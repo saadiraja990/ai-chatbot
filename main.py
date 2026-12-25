@@ -1066,7 +1066,7 @@ def remove_chat_doc():
 # ============================================================
 
 try:
-    initialize_mysql()
+    pass  # initialize_mysql()
     initialize_faqs()
 except Exception as error:
     st.error(
