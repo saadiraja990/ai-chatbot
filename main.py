@@ -2573,3 +2573,23 @@ st.html(f"""
   <div class="footer-right">Learn • Grow • Excel</div>
 </div>
 """)
+# ---- DEMO MODE: MySQL ke baghair interface dikhane ke liye ----
+class DemoCursor:
+    lastrowid = 0
+    rowcount = 0
+    def execute(self, *args, **kwargs): pass
+    def executemany(self, *args, **kwargs): pass
+    def fetchone(self): return None
+    def fetchall(self): return []
+    def fetchmany(self, *args): return []
+    def close(self): pass
+
+class DemoConnection:
+    def cursor(self, *args, **kwargs): return DemoCursor()
+    def commit(self): pass
+    def rollback(self): pass
+    def close(self): pass
+    def is_connected(self): return True
+
+def get_connection():
+    return DemoConnection()
