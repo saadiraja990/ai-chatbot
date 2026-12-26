@@ -1,5 +1,7 @@
 
 import mysql.connector
+import certifi
+import streamlit as st
 import hashlib
 import secrets
 import hmac
@@ -9,15 +11,19 @@ import hmac
 
 def get_connection():
 
-    connection = mysql.connector.connect(
-        host="localhost",
-        user="helpdesk_app",
-        password="HelpdeskTest@2026",
-        database="university_helpdesk",
-        port=3306
-    )
+    # Online MySQL ki settings Streamlit Secrets se aati hain (GitHub par nahi)
+    cfg = st.secrets["mysql"]
 
-    return connection
+    return mysql.connector.connect(
+        host=cfg["host"],
+        port=int(cfg["port"]),
+        user=cfg["user"],
+        password=cfg["password"],
+        database=cfg["database"],
+        ssl_ca=certifi.where(),
+        ssl_verify_cert=True,
+        ssl_verify_identity=True
+    )
 
 
 # 2. PASSWORD HASHING
@@ -133,23 +139,3 @@ if __name__ == "__main__":
 
     test_database()
     add_default_admins()
-# ---- DEMO MODE ----
-class DemoCursor:
-    lastrowid = 0
-    rowcount = 0
-    def execute(self, *args, **kwargs): pass
-    def executemany(self, *args, **kwargs): pass
-    def fetchone(self): return None
-    def fetchall(self): return []
-    def fetchmany(self, *args): return []
-    def close(self): pass
-
-class DemoConnection:
-    def cursor(self, *args, **kwargs): return DemoCursor()
-    def commit(self): pass
-    def rollback(self): pass
-    def close(self): pass
-    def is_connected(self): return True
-
-def get_connection():
-    return DemoConnection()

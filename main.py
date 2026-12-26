@@ -1066,8 +1066,8 @@ def remove_chat_doc():
 # ============================================================
 
 try:
-    pass  # initialize_mysql()
-    pass  # initialize_faqs()
+    initialize_mysql()
+    initialize_faqs()
 except Exception as error:
     st.error(
         "MySQL setup failed. Check MySQL Server, database tables and "

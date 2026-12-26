@@ -44,8 +44,20 @@ logger = logging.getLogger(__name__)
 groq_client = None
 gemini_client = None
 
-groq_api_key = os.getenv("GROQ_API_KEY")
-gemini_api_key = os.getenv("GEMINI_API_KEY")
+def _read_key(name):
+    """Laptop par environment variable se, Streamlit Cloud par Secrets se."""
+    value = os.getenv(name)
+    if value:
+        return value
+    try:
+        import streamlit as st
+        return st.secrets.get(name)
+    except Exception:
+        return None
+
+
+groq_api_key = _read_key("GROQ_API_KEY")
+gemini_api_key = _read_key("GEMINI_API_KEY")
 
 
 if groq_api_key:

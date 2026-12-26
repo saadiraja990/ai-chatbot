@@ -1,2 +1,9 @@
 streamlit
 mysql-connector-python
+certifi
+groq
+google-genai
+openpyxl
+pypdf
+python-docx
+python-pptx
