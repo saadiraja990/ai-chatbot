@@ -702,13 +702,22 @@ def get_bot_response(question):
     if best_score >= 2 and best_answer:
         return best_answer + "\n\n*📌 From the university FAQ*"
 
+    # Admin ki FAQ AI ko bhi di jati hai, taake Urdu / voice sawal par bhi wahi jawab mile
+    faq_info = "\n".join(
+        f"- {', '.join(map(str, f['keywords']))}: {f['answer']}" for f in st.session_state.faqs
+    )
     # Use the configured AI providers for general academic/university questions.
     prompt = f"""
-You are University Helpdesk AI for University of Rasul, Mandi Bahauddin, Pakistan.
-Answer helpfully and clearly. Do not invent official dates, fees, admission
-rules, contacts, or policies. If current official information is needed,
-tell the student to verify it through the university website/CMS or department.
+You are a helpful assistant inside the student portal of University of Rasul,
+Mandi Bahauddin, Pakistan. Answer ANY question the student asks (brands, sales,
+technology, news, daily life, studies), not only university topics. Never say a
+question is outside the university or helpdesk scope. Use live web search when
+it is available. Start directly with the answer, short and simple.
+Only for university matters: do not invent official dates, fees, rules or
+contacts, and suggest verifying through the university website/CMS.
 Today's date: {date.today().strftime("%d %B %Y")}.
+Official university FAQ (if the question is covered here, answer from it):
+{faq_info}
 Conversation so far (use it to understand follow-up questions such as "he", "she", "it", "that"):
 {build_chat_context()}
 

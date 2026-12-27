@@ -24,7 +24,7 @@ SEARCH_MAX_OUTPUT_TOKENS = 4000     # searching + answering needs more room
 SEARCH_TIMEOUT_SECONDS = 60.0
 # For questions that need fresh facts, Gemini (Google Search grounding) is tried first,
 # then Groq (browser_search). Set to False to try Groq first.
-SEARCH_PREFERS_GEMINI = True
+SEARCH_PREFERS_GEMINI = False
 
 # [NEW] Voice -> text. Groq Whisper is tried first, Gemini is the backup.
 # No language is given, so the language is detected automatically (Urdu, Hindi, English...).
@@ -44,14 +44,21 @@ logger = logging.getLogger(__name__)
 groq_client = None
 gemini_client = None
 
+def _clean(value):
+    """Paste karte waqt aayi extra space, nayi line ya quotes hata deta hai."""
+    if not value:
+        return None
+    return "".join(ch for ch in str(value) if "!" <= ch <= "~" and ch not in "\"'") or None
+
+
 def _read_key(name):
     """Laptop par environment variable se, Streamlit Cloud par Secrets se."""
     value = os.getenv(name)
     if value:
-        return value
+        return _clean(value)
     try:
         import streamlit as st
-        return st.secrets.get(name)
+        return _clean(st.secrets.get(name))
     except Exception:
         return None
 
