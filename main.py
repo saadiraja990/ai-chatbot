@@ -1065,9 +1065,16 @@ def remove_chat_doc():
 # 5. INITIALIZE DATABASE AND SESSION
 # ============================================================
 
-try:
+@st.cache_resource(show_spinner=False)
+def setup_database_once():
+    """Yeh check sirf app start hone par chalta hai, har click par nahi."""
     initialize_mysql()
     initialize_faqs()
+    return True
+
+
+try:
+    setup_database_once()
 except Exception as error:
     st.error(
         "MySQL setup failed. Check MySQL Server, database tables and "
@@ -1076,23 +1083,18 @@ except Exception as error:
     st.exception(error)
     st.stop()
 
+# Records sirf pehli dafa load hote hain
 try:
-    db_students, db_passwords = load_students_from_db()
-    db_admins = load_admins_from_db()
-    db_faqs = load_faqs_from_db()
+    if "students" not in st.session_state:
+        st.session_state.students, st.session_state.student_passwords = load_students_from_db()
+    if "admins" not in st.session_state:
+        st.session_state.admins = load_admins_from_db()
+    if "faqs" not in st.session_state:
+        st.session_state.faqs = load_faqs_from_db()
 except Exception as error:
     st.error("Could not load project records from MySQL.")
     st.exception(error)
     st.stop()
-
-if "students" not in st.session_state:
-    st.session_state.students = db_students
-if "student_passwords" not in st.session_state:
-    st.session_state.student_passwords = db_passwords
-if "admins" not in st.session_state:
-    st.session_state.admins = db_admins
-if "faqs" not in st.session_state:
-    st.session_state.faqs = db_faqs
 
 DEFAULT_STATE = {
     "user_id": None,

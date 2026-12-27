@@ -5,11 +5,17 @@ import streamlit as st
 import hashlib
 import secrets
 import hmac
+import queue
+import time
 
 
 # 1. DATABASE CONNECTION
 
-def get_connection():
+# Connection baar baar banane ke bajaye dobara use hota hai (app tez chalti hai)
+_idle = queue.LifoQueue(maxsize=5)
+
+
+def _new_connection():
 
     # Online MySQL ki settings Streamlit Secrets se aati hain (GitHub par nahi)
     cfg = st.secrets["mysql"]
@@ -24,6 +30,40 @@ def get_connection():
         ssl_verify_cert=True,
         ssl_verify_identity=True
     )
+
+
+class _Reusable:
+
+    def __init__(self, connection):
+        self._connection = connection
+
+    def __getattr__(self, name):
+        return getattr(self._connection, name)
+
+    def close(self):
+        connection, self._connection = self._connection, None
+        if connection is None:
+            return
+        try:
+            connection.rollback()          # adhoora kaam saaf, taza data milta hai
+            _idle.put_nowait((connection, time.monotonic()))
+        except Exception:
+            try:
+                connection.close()
+            except Exception:
+                pass
+
+
+def get_connection():
+
+    while True:
+        try:
+            connection, last_used = _idle.get_nowait()
+        except queue.Empty:
+            return _Reusable(_new_connection())
+        # kaafi dair se khali connection ko pehle check karein
+        if time.monotonic() - last_used < 60 or connection.is_connected():
+            return _Reusable(connection)
 
 
 # 2. PASSWORD HASHING
