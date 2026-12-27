@@ -169,11 +169,138 @@ td:nth-child(3){min-width:120px}
 td:first-child{border-radius:10px 0 0 10px;font-weight:700}td:last-child{border-radius:0 10px 10px 0;color:var(--muted)}
 .tp{display:inline-block;padding:3px 9px;border-radius:999px;font:800 11px 'JetBrains Mono',monospace;background:#fff;border:1.5px solid currentColor;white-space:nowrap}
 @media(max-width:820px){.bot{grid-template-columns:1fr}.player{margin-left:0}}
+/* ================= IS CRYPTOGRAPHY LAB (its own look) ================= */
+.cx-app{--cy:#22d3ee;--cy2:#0891b2;--am:#fbbf24;--am2:#d97706;--gr:#34d399;--gr2:#059669;--ink2:#0b1530;--k:1}
+.cx-hd{display:flex;gap:16px;align-items:center;padding:16px 20px;border-radius:20px;margin-bottom:12px;
+ background:linear-gradient(120deg,#d5f5fb,#fff 70%);border:1px solid #fff;box-shadow:0 14px 30px -22px rgba(7,26,61,.5)}
+.cx-hd .ic{width:58px;height:58px;flex:none;border-radius:18px;display:grid;place-items:center;font-size:28px;color:#fff;
+ background:linear-gradient(135deg,#0891b2,#0e7490);box-shadow:0 12px 22px -10px #0891b2}
+.cx-hd h2{margin:0;font:700 25px 'Fraunces',Georgia,serif;color:var(--ink)}
+.cx-hd p{margin:3px 0 0;color:#475569;font-size:13.5px;line-height:1.5}
+.cx-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.cx-chip{border:1.5px solid #a5e3ef;background:#fff;color:#0e7490;border-radius:999px;padding:4px 11px;font:700 11.5px 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:.15s}
+.cx-chip:hover,.cx-chip.on{background:#0e7490;color:#fff;border-color:#0e7490}
+.cx-in{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;padding:14px 16px;border-radius:18px;background:#fff;border:1px solid var(--line);margin-bottom:12px;box-shadow:0 14px 30px -24px rgba(7,26,61,.5)}
+.cx-in .f label{display:block;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+.cx-in .f input{padding:9px 12px;border-radius:12px;border:1.5px solid var(--line);font:600 14px 'JetBrains Mono',monospace;background:#f8fafc;outline:0;color:var(--ink);width:150px}
+.cx-in .f input:focus{border-color:#0891b2;box-shadow:0 0 0 3px #cff3f9}
+.cx-in .f.w input{width:230px}
+.cx-btns{display:flex;flex-wrap:wrap;gap:8px}
+.cx-b{border:0;cursor:pointer;padding:10px 16px;border-radius:12px;font:700 13px 'Plus Jakarta Sans',sans-serif;color:#fff;transition:.18s;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 16px -12px rgba(7,26,61,.7)}
+.cx-b:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.cx-b.k{background:linear-gradient(135deg,#f59e0b,#b45309)}.cx-b.e{background:linear-gradient(135deg,#10b981,#047857)}
+.cx-b.d{background:linear-gradient(135deg,#fb7185,#be123c)}.cx-b.a{background:linear-gradient(135deg,#0891b2,#0e7490)}.cx-b.m{background:linear-gradient(135deg,#94a3b8,#475569)}
+.cx-err{color:#be123c;font-weight:700;font-size:13px;width:100%}
+.cx-main{display:grid;grid-template-columns:230px minmax(0,1fr);gap:12px;align-items:start}
+.cx-steps{border-radius:18px;background:#fff;border:1px solid var(--line);padding:10px;max-height:640px;overflow:auto;box-shadow:0 14px 30px -24px rgba(7,26,61,.5)}
+.cx-ph{font:800 10.5px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#0e7490;margin:10px 6px 4px}
+.cx-ph:first-child{margin-top:2px}
+.cx-st{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;border:0;background:transparent;cursor:pointer;padding:6px 8px;border-radius:10px;font:600 12.5px/1.35 'Plus Jakarta Sans',sans-serif;color:#475569}
+.cx-st i{font-style:normal;flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;font-weight:800;background:#eef2f7;color:#64748b}
+.cx-st:hover{background:#f1f5f9}.cx-st.done i{background:#cff3f9;color:#0e7490}
+.cx-st.on{background:linear-gradient(90deg,#d5f5fb,#fff);color:var(--ink)}.cx-st.on i{background:#0891b2;color:#fff}
+.cx-stage{border-radius:22px;overflow:hidden;background:radial-gradient(900px 400px at 80% -20%,#17306b,transparent 60%),linear-gradient(160deg,#0b1530,#101d3f);
+ box-shadow:0 26px 50px -28px rgba(7,26,61,.8);border:1px solid #1e3a6e;color:#e2e8f0}
+.cx-top{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid rgba(148,163,184,.18)}
+.cx-tag{flex:none;padding:4px 10px;border-radius:999px;background:rgba(34,211,238,.14);color:var(--cy);font:800 11px 'JetBrains Mono',monospace;border:1px solid rgba(34,211,238,.35)}
+.cx-top h3{margin:0;font:700 19px 'Fraunces',Georgia,serif;color:#fff;flex:1}
+.cx-why{flex:none;border:1px solid rgba(251,191,36,.5);background:rgba(251,191,36,.12);color:var(--am);border-radius:999px;padding:6px 12px;font:700 12px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.cx-why:hover{background:rgba(251,191,36,.25)}
+.cx-scene{padding:22px 20px 14px;min-height:330px}
+.cx-say{margin:0 18px 16px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.06);border-left:4px solid var(--cy);font-size:14.5px;line-height:1.55;color:#e2e8f0}
+.cx-say b{color:#fff}.cx-say .k{color:var(--am)}.cx-say .g{color:var(--gr)}
+.cx-player{display:flex;align-items:center;gap:10px;margin:12px 0;padding:8px 12px;border-radius:14px;background:#f1f5f9}
+.cx-player .pb{width:38px;height:38px;border:0;border-radius:11px;cursor:pointer;font-size:15px;color:#0e7490;background:#fff;box-shadow:0 6px 12px -8px rgba(7,26,61,.6)}
+.cx-player .pb.pp{background:linear-gradient(135deg,#0891b2,#0e7490);color:#fff}
+.cx-prog{flex:1;height:6px;border-radius:6px;background:#dbe4f0;overflow:hidden}.cx-prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#22d3ee,#0891b2);transition:width .3s}
+.cx-cnt{font:800 12px 'JetBrains Mono',monospace;color:#0e7490;min-width:64px;text-align:right}
+.cx-concept{display:none;border-radius:18px;padding:16px 20px;margin-top:12px;background:#fffbeb;border:1.5px solid #fcd34d;box-shadow:0 14px 30px -24px rgba(146,64,14,.6);animation:cxIn .35s ease both}
+.cx-concept.open{display:block}
+.cx-concept h4{margin:0 0 6px;font:700 18px 'Fraunces',Georgia,serif;color:#92400e;display:flex;justify-content:space-between}
+.cx-concept h4 button{border:0;background:transparent;font-size:18px;cursor:pointer;color:#92400e}
+.cx-concept p,.cx-concept li{font-size:14px;line-height:1.6;color:#451a03;margin:4px 0}
+.cx-concept code{background:#fef3c7;border-radius:6px;padding:1px 6px;font:600 13px 'JetBrains Mono',monospace;color:#7c2d12}
+.cx-concept .ex{margin-top:8px;padding:10px 12px;border-radius:12px;background:#fff;border:1px dashed #f59e0b;font:600 13px/1.6 'JetBrains Mono',monospace;color:#7c2d12;white-space:pre-wrap}
+/* ---- animated pieces ---- */
+@keyframes cxIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes cxPop{from{opacity:0;transform:translateY(10px) scale(.55)}to{opacity:1;transform:none}}
+@keyframes cxDrop{from{opacity:0;transform:translateY(-34px) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes cxSlide{to{transform:translate(var(--dx,0),var(--dy,0))}}
+@keyframes cxGlow{0%,100%{box-shadow:0 0 0 0 rgba(251,191,36,0)}50%{box-shadow:0 0 0 6px rgba(251,191,36,.35)}}
+@keyframes cxDraw{to{stroke-dashoffset:0}}
+.cx-a{opacity:0;animation:cxIn .5s ease both;animation-delay:calc(var(--d,0) * 120ms * var(--k))}
+.cx-row{display:flex;align-items:center;gap:12px;margin:7px 0;min-height:36px}
+.cx-rl{width:170px;flex:none;text-align:right;font:700 13px 'Plus Jakarta Sans',sans-serif;color:#94a3b8}
+.cx-tiles{display:flex;gap:5px;align-items:center}
+.cx-gap{width:10px}
+.cx-bit{width:30px;height:34px;border-radius:9px;display:grid;place-items:center;font:800 16px 'JetBrains Mono',monospace;
+ opacity:0;animation:cxPop .45s cubic-bezier(.2,.9,.3,1.4) both;animation-delay:calc(var(--d,0) * 70ms * var(--k))}
+.cx-bit.b1{background:linear-gradient(145deg,#22d3ee,#0891b2);color:#04222b;box-shadow:0 0 14px -4px #22d3ee}
+.cx-bit.b0{background:#1b2a4f;color:#7dd3fc;border:1.5px solid #2c4377}
+.cx-bit.key.b1{background:linear-gradient(145deg,#fcd34d,#d97706);color:#3b1d02;box-shadow:0 0 14px -4px #fbbf24}
+.cx-bit.key.b0{background:#33260b;color:#fcd34d;border-color:#7c5a12}
+.cx-bit.res.b1{background:linear-gradient(145deg,#6ee7b7,#059669);color:#022c22;box-shadow:0 0 14px -4px #34d399}
+.cx-bit.res.b0{background:#0d3328;color:#6ee7b7;border-color:#166b52}
+.cx-bit.hl{outline:2.5px solid #f472b6;outline-offset:2px}
+.drop .cx-bit{animation-name:cxDrop}
+.cx-bit.mv{animation:cxPop .45s both,cxSlide .9s ease-in-out forwards;animation-delay:0ms,calc(900ms * var(--k))}
+.cx-note{opacity:0;animation:cxIn .5s both;animation-delay:calc(var(--d,0) * 70ms * var(--k));font:600 13px 'JetBrains Mono',monospace;color:#cbd5e1}
+.cx-bar{display:flex;align-items:center;gap:12px;margin:2px 0}
+.cx-bar span{width:170px;text-align:right;font:800 13px 'JetBrains Mono',monospace;color:var(--am)}
+.cx-bar i{display:block;height:2px;width:0;background:linear-gradient(90deg,var(--am),var(--cy));animation:cxW .6s ease forwards;animation-delay:calc(var(--d,0) * 70ms * var(--k))}
+@keyframes cxW{to{width:var(--w,300px)}}
+.cx-legend{margin-top:10px;font:600 12px 'JetBrains Mono',monospace;color:#94a3b8}
+.cx-flex{display:flex;flex-wrap:wrap;gap:26px;align-items:center}
+.cx-col{display:flex;flex-direction:column;gap:6px}
+.cx-mat{display:inline-flex;flex-direction:column;align-items:center;gap:6px}
+.cx-mt{font:700 12px 'Plus Jakarta Sans',sans-serif;color:#94a3b8;letter-spacing:.06em;text-transform:uppercase}
+.cx-grid{display:grid;grid-template-columns:92px 92px;gap:10px;padding:10px;border-radius:16px;border:2px solid #2c4377;background:rgba(255,255,255,.03)}
+.cx-cell{position:relative;height:58px;border-radius:12px;display:grid;place-items:center;font:800 18px 'JetBrains Mono',monospace;color:#e0f2fe;
+ background:linear-gradient(150deg,#1d3a75,#16264d);border:1.5px solid #335a9e;opacity:0;animation:cxPop .5s both;animation-delay:calc(var(--d,0) * 90ms * var(--k))}
+.cx-cell small{position:absolute;top:3px;left:7px;font:700 10px 'Plus Jakarta Sans',sans-serif;color:#7dd3fc}
+.cx-cell.mv{animation:cxPop .5s both,cxSlide 1s ease-in-out forwards;animation-delay:0ms,calc(1000ms * var(--k))}
+.cx-cell.hl{border-color:var(--am);animation:cxPop .5s both,cxGlow 1.4s ease-in-out 2;animation-delay:calc(var(--d,0) * 90ms * var(--k)),calc(600ms * var(--k))}
+.cx-cell.new{background:linear-gradient(150deg,#0f5c46,#0b3d30);border-color:#34d399;color:#d1fae5}
+.cx-arrow{font:800 30px 'Plus Jakarta Sans',sans-serif;color:var(--cy);opacity:0;animation:cxIn .5s both;animation-delay:calc(var(--d,0) * 120ms * var(--k))}
+.cx-line{white-space:nowrap;font:600 17px/1.5 'JetBrains Mono',monospace;color:#e2e8f0;margin:5px 0;opacity:0;animation:cxIn .5s both;animation-delay:calc(var(--d,0) * 260ms * var(--k))}
+.cx-line.big{font-size:21px}.cx-line .k{color:var(--am)}.cx-line .g{color:var(--gr)}.cx-line .cy{color:var(--cy)}.cx-line .m{color:#94a3b8;font-size:14px}
+.cx-box{display:inline-block;padding:4px 14px;border-radius:12px;border:2px solid var(--gr);color:var(--gr);background:rgba(52,211,153,.1);font-weight:800}
+.cx-card{display:inline-flex;flex-direction:column;gap:2px;padding:12px 18px;border-radius:16px;min-width:150px;background:rgba(255,255,255,.06);border:1.5px solid #335a9e;opacity:0;animation:cxIn .55s both;animation-delay:calc(var(--d,0) * 200ms * var(--k))}
+.cx-card small{font:800 10.5px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#94a3b8}
+.cx-card b{font:800 22px 'JetBrains Mono',monospace;color:#fff}
+.cx-card.pub{border-color:var(--gr);background:rgba(52,211,153,.1)}.cx-card.pub b{color:var(--gr)}
+.cx-card.prv{border-color:#f472b6;background:rgba(244,114,182,.1)}.cx-card.prv b{color:#f9a8d4}
+.cx-card.key{border-color:var(--am);background:rgba(251,191,36,.1)}.cx-card.key b{color:var(--am)}
+.cx-tbl{border-collapse:separate;border-spacing:0 5px;font:600 14px 'JetBrains Mono',monospace}
+.cx-tbl th{font:800 11px 'Plus Jakarta Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7dd3fc;text-align:left;padding:2px 12px}
+.cx-tbl td{padding:7px 12px;background:rgba(255,255,255,.05);color:#e2e8f0}
+.cx-tbl tr{opacity:0;animation:cxIn .45s both;animation-delay:calc(var(--d,0) * 200ms * var(--k))}
+.cx-tbl tr.ok td{background:rgba(52,211,153,.16);color:#d1fae5}.cx-tbl tr.no td{color:#94a3b8}
+.cx-tbl td:first-child{border-radius:10px 0 0 10px}.cx-tbl td:last-child{border-radius:0 10px 10px 0}
+.cx-ladder{display:inline-grid;grid-template-columns:auto auto auto;font:700 17px 'JetBrains Mono',monospace;color:#e2e8f0}
+.cx-ladder>div{padding:4px 12px;opacity:0;animation:cxIn .4s both;animation-delay:calc(var(--d,0) * 170ms * var(--k))}
+.cx-ladder .dv{border-right:2px solid #7dd3fc;color:#7dd3fc;text-align:right}
+.cx-ladder .vl{border-bottom:2px solid #7dd3fc}.cx-ladder .rm{color:var(--am)}
+.cx-ldiv{display:inline-grid;grid-template-columns:auto auto;font:700 19px/1.4 'JetBrains Mono',monospace;color:#e2e8f0}
+.cx-ldiv>div{padding:0 10px;text-align:right;opacity:0;animation:cxIn .45s both;animation-delay:calc(var(--d,0) * 260ms * var(--k))}
+.cx-ldiv .dv{border-right:2px solid #7dd3fc;color:#7dd3fc}
+.cx-ldiv .top{border-bottom:2px solid #7dd3fc}
+.cx-ldiv .sub{border-bottom:2px solid #475569;color:#94a3b8}
+.cx-ldiv .rem{color:var(--gr)}
+.cx-env{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1.5px dashed #64748b;font:800 18px 'JetBrains Mono',monospace;opacity:0;animation:cxIn .5s both;animation-delay:calc(var(--d,0) * 200ms * var(--k))}
+.cx-svg circle.pt{fill:#334f8a;transition:.3s}
+.cx-svg circle.on{fill:var(--cy)}
+.cx-svg .lab{font:800 12px 'JetBrains Mono',monospace}
+.cx-svg path.draw{stroke-dasharray:600;stroke-dashoffset:600;animation:cxDraw 1.2s ease forwards;animation-delay:calc(var(--d,0) * 150ms * var(--k))}
+.cx-svg .pop{opacity:0;animation:cxPop .45s both;animation-delay:calc(var(--d,0) * 150ms * var(--k));transform-box:fill-box;transform-origin:center}
+@media(max-width:860px){.cx-main{grid-template-columns:1fr}.cx-steps{max-height:220px}.cx-rl,.cx-bar span{width:110px}}
+
 </style></head>
 <body>
 <div class="app" id="app">
   <div class="cats" id="cats"></div>
   <div class="items" id="items"></div>
+  <div id="stdLab">
   <div class="hd"><div class="ic" id="hIcon"></div><div><h2 id="hName"></h2><p id="hTag"></p><div class="use" id="hUse"></div></div><div class="badges" id="hBadges"></div></div>
   <div class="stagecard"><div id="wrap"><div id="sizer"><div id="stage"></div></div></div></div>
   <div class="prog"><i id="progBar"></i></div>
@@ -194,6 +321,26 @@ td:first-child{border-radius:10px 0 0 10px;font-weight:700}td:last-child{border-
   <div class="bot">
     <div class="card code"><h4 id="codeTitle">Pseudocode (C++)</h4><div id="code"></div></div>
     <div class="card"><h4 id="cxTitle">Time complexity</h4><table id="cx"></table></div>
+  </div>
+</div>
+
+  <div id="cryptoApp" class="cx-app" style="display:none">
+    <div class="cx-hd"><div class="ic" id="cxIc"></div><div style="flex:1"><h2 id="cxName"></h2><p id="cxDesc"></p><div class="cx-chips" id="cxChips"></div></div></div>
+    <div class="cx-in"><div id="cxFields" style="display:flex;flex-wrap:wrap;gap:12px"></div><div class="cx-btns" id="cxOps"></div><div class="cx-err" id="cxErr"></div></div>
+    <div class="cx-main">
+      <div class="cx-steps" id="cxSteps"></div>
+      <div>
+        <div class="cx-stage">
+          <div class="cx-top"><span class="cx-tag" id="cxTag"></span><h3 id="cxStepTitle"></h3><button class="cx-why" id="cxWhy"></button></div>
+          <div class="cx-scene" id="cxScene"></div>
+          <div class="cx-say" id="cxSay"></div>
+        </div>
+        <div class="cx-player"><button class="pb" id="cxPrev" title="Previous step">⏮</button><button class="pb pp" id="cxPlay" title="Play / Pause">▶</button><button class="pb" id="cxNext" title="Next step">⏭</button><button class="pb" id="cxRe" title="Replay this step">↻</button>
+          <div class="cx-prog"><i id="cxProg"></i></div><span class="cx-cnt" id="cxCnt"></span>
+          <div class="spd">Speed <input id="cxSpd" type="range" min="0.5" max="2.5" step="0.25" value="1"></div></div>
+        <div class="cx-concept" id="cxConcept"></div>
+      </div>
+    </div>
   </div>
 </div>
 <script>
@@ -344,7 +491,7 @@ const GROUPS = [
   { id: 'tree', name: 'Trees', icon: '🌳', ac: '#7c3aed', ad: '#5b21b6', al: '#ece5ff', items: ['gtree', 'bt', 'bst'] },
   { id: 'sort', name: 'Sorting', icon: '📊', ac: '#e8890c', ad: '#c2410c', al: '#ffefd2', items: ['bubble', 'insertion', 'selection', 'quick', 'merge'] },
   { id: 'ai', name: 'AI Trees', icon: '🧠', lang: 'Python', ac: '#db2777', ad: '#9d174d', al: '#fde4f1', items: ['dfs', 'ids', 'bidir', 'ucs', 'minimax', 'alphabeta'] },
-  { id: 'crypto', name: 'IS Cryptography', icon: '🔐', lang: 'Python', ac: '#0891b2', ad: '#0e7490', al: '#d5f5fb', items: ['sdes', 'saes', 'rsa', 'dh'] }
+  { id: 'crypto', name: 'IS Cryptography', icon: '🔐', lang: 'Python', ac: '#0891b2', ad: '#0e7490', al: '#d5f5fb', items: ['des', 'aes', 'rsa', 'ecc'] }
 ];
 let curId = null, model = null, curOp = null;
 
@@ -393,6 +540,14 @@ function select(id) {
   const g = GROUPS.find(x => x.items.includes(id));
   const app = $('#app');
   app.style.setProperty('--ac', g.ac); app.style.setProperty('--ad', g.ad); app.style.setProperty('--al', g.al);
+  if (st.crypto) {                       /* IS Cryptography has its own animated lab */
+    buildNav(g.id);
+    $('#stdLab').style.display = 'none'; $('#cryptoApp').style.display = '';
+    CX.open(id); setTimeout(autosize, 120);
+    return;
+  }
+  if (typeof CX !== 'undefined') CX.stop();
+  $('#stdLab').style.display = ''; $('#cryptoApp').style.display = 'none';
   model = st.init();
   buildNav(g.id);
   $('#hIcon').textContent = st.icon;
@@ -2468,498 +2623,575 @@ S.gtree = {
   ]
 };
 
+
 /* =====================================================================
-   IS CRYPTOGRAPHY  (pseudocode in Python)
-   Symmetric : S-DES (Simplified DES), S-AES (Simplified AES, nibbles in a 2x2 matrix)
-   Asymmetric: RSA (key generation + encryption + decryption), Diffie-Hellman key exchange
-   One generic scene draws: bit rows, permutation arrows, S-box grids, nibble matrices and cards.
+   IS CRYPTOGRAPHY LAB  —  its own animated engine (no pseudocode)
+   DES and AES follow the class notes method and wording; RSA follows the
+   Step #1 … Step #6 notes; ECC uses the curve equations step by step.
+   Every step has a concept: press "What is this?" or a concept chip.
    ===================================================================== */
-const bitsOf = s => s.split('');
-const xorB = (a, b) => a.map((x, i) => (x === b[i] ? '0' : '1'));
-const permB = (b, t) => t.map(i => b[i - 1]);
-const lsB = (b, n) => b.slice(n).concat(b.slice(0, n));
-const toBits = (n, len) => n.toString(2).padStart(len, '0').split('');
-const bval = a => parseInt(a.join(''), 2);
-const hx = n => n.toString(16).toUpperCase();
-const sub = t => t.map(v => '←' + v);
+const CX = (() => {
+  const q = s => document.querySelector(s);
+  const X = (a, b) => a.split('').map((c, i) => (c === b[i] ? '0' : '1')).join('');
+  const B8 = n => n.toString(2).padStart(8, '0');
+  const esc2 = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  let id = null, steps = [], si = 0, timer = null;
 
-/* ---------- generic crypto scene ---------- */
-function cryptoScene(m, h) {
-  const st = S[curId];
-  const v = (h.rows || h.cards || h.mats || h.grids) ? h : Object.assign({}, st.idle(m), h.fm ? { fm: h.fm } : {});
-  const it = [], where = {};
-  let y = (v.rows || []).some(r => r.same) ? 30 : 14, maxX = 760, maxY = 40, first = true;
-  (v.rows || []).forEach(r => {
-    if (!r.same) { y += first ? 0 : (r.dy != null ? r.dy : 56); first = false; }
-    const ry = r.y != null ? r.y : y;
-    const w = r.w || 30, x0 = r.x || 210, gap = r.gap || 0;
-    const xs = r.cells.map((_, i) => x0 + i * (w + 5) + (gap ? Math.floor(i / gap) * 12 : 0));
-    where[r.k] = { xs, y: ry, w };
-    if (r.label && r.same) it.push(T('lb' + r.k, xs[0] + (xs[xs.length - 1] + w - xs[0]) / 2, ry - 19, r.label, 'hint', 200));
-    else if (r.label) it.push(T('lb' + r.k, x0 - 105, ry + 8, r.label, 'info', 190));
-    r.cells.forEach((c, i) => {
-      let cls = 'sm' + (r.cls ? ' ' + r.cls : '');
-      if (r.bits !== false && c === '0') cls += ' zero';
-      if (r.hl && r.hl[i]) cls += ' ' + r.hl[i];
-      if (c === '') cls = 'empty';
-      it.push(B('c' + r.k + '_' + i, xs[i], ry, w, 32, c, cls));
-      if (r.sub && r.sub[i] != null) it.push(T('s' + r.k + '_' + i, xs[i] + w / 2, ry + 36, r.sub[i], 'idx', w + 8));
+  /* ---------------- drawing helpers (return HTML) ---------------- */
+  function tiles(bits, o) {
+    o = o || {};
+    const step = o.step == null ? 1 : o.step, d0 = o.d0 || 0;
+    let h = '';
+    bits.split('').forEach((b, i) => {
+      if (o.group && i && i % o.group === 0) h += '<i class="cx-gap"></i>';
+      const mv = o.move && o.move[i] != null ? ' mv' : '';
+      const st = `--d:${d0 + i * step};` + (mv ? `--dx:${o.move[i]}px;` : '');
+      h += `<b class="cx-bit b${b} ${o.t || ''}${mv}${(o.hl || []).includes(i) ? ' hl' : ''}" style="${st}">${b}</b>`;
     });
-    const endX = xs.length ? xs[xs.length - 1] + w : x0;
-    if (r.note) it.push(T('nt' + r.k, endX + 16 + 110, ry + 8, r.note, 'hint', 220));
-    maxX = Math.max(maxX, endX + (r.note ? 250 : 20));
-    maxY = Math.max(maxY, ry + 32 + (r.sub ? 22 : 0));
-  });
-  (v.lines || []).forEach((ln, j) => {
-    const a = where[ln[0]], b = where[ln[2]];
-    if (!a || !b || a.xs[ln[1]] == null || b.xs[ln[3]] == null) return;
-    it.push(L('ln' + j, a.xs[ln[1]] + a.w / 2, a.y + 33, b.xs[ln[3]] + b.w / 2, b.y - 2, ln[4] || 'f', true));
-  });
-  (v.grids || []).forEach(g => {
-    const cw = g.cw || 34, ch = 26, gx = g.x, gy = g.y;
-    const hl = (g.hl || []).map(p => p.join(','));
-    it.push(T('gt' + g.k, gx + (g.data[0].length * (cw + 4)) / 2 + 22, gy, g.title, 'info', 240));
-    g.data[0].forEach((_, c) => it.push(T('gc' + g.k + c, gx + 30 + c * (cw + 4) + cw / 2, gy + 22, g.colLab ? g.colLab[c] : c, 'idx', cw)));
-    g.data.forEach((row, r) => {
-      it.push(T('gr' + g.k + r, gx + 10, gy + 44 + r * (ch + 4), g.rowLab ? g.rowLab[r] : r, 'idx', 30));
-      row.forEach((val, c) => it.push(B('g' + g.k + r + '_' + c, gx + 30 + c * (cw + 4), gy + 40 + r * (ch + 4), cw, ch, val, 'sm ' + (hl.includes(r + ',' + c) ? 'cur' : 'zero'))));
-    });
-    maxX = Math.max(maxX, gx + 30 + g.data[0].length * (cw + 4) + 20);
-    maxY = Math.max(maxY, gy + 40 + g.data.length * (ch + 4));
-  });
-  /* 2x2 nibble matrices: n = [n0, n1, n2, n3] laid out column-major [[n0, n2], [n1, n3]] */
-  (v.mats || []).forEach(mt => {
-    const cw = 76, ch = 46, pos = [[0, 0], [1, 0], [0, 1], [1, 1]];
-    if (mt.title) it.push(T('mt' + mt.k, mt.x + cw + 3, mt.y, mt.title, 'info', 190));
-    mt.n.forEach((nib, i) => {
-      const [r, c] = pos[i];
-      const html = mt.raw ? String(nib) : `<div style="line-height:1.1;text-align:center">${toBits(nib, 4).join('')}<br><span style="font-size:11px;opacity:.85">${hx(nib)}</span></div>`;
-      it.push(B('m' + mt.k + i, mt.x + c * (cw + 6), mt.y + 26 + r * (ch + 6), cw, ch, html, 'sm' + (mt.hl && mt.hl[i] ? ' ' + mt.hl[i] : '')));
-    });
-    maxX = Math.max(maxX, mt.x + 2 * (cw + 6) + 20);
-    maxY = Math.max(maxY, mt.y + 26 + 2 * (ch + 6));
-  });
-  (v.cards || []).forEach(c => {
-    it.push(B('cd' + c.k, c.x, c.y, c.w, c.h, c.html, c.cls || 'kcard'));
-    maxX = Math.max(maxX, c.x + c.w + 20); maxY = Math.max(maxY, c.y + c.h);
-  });
-  (v.texts || []).forEach(t => {
-    it.push(T('tx' + t.k, t.x, t.y, t.html, t.cls || 'big', t.w || 60));
-    maxY = Math.max(maxY, t.y + 30);
-  });
-  const W = Math.max(780, maxX);
-  if (v.fm) { it.push(B('fm', 20, maxY + 22, W - 40, 46, '<span>' + v.fm + '</span>', 'formula')); maxY += 80; }   /* one span keeps the spaces */
-  return { items: it, W, H: maxY + 18 };
-}
-
-function cryptoDef(id, o) {
-  S[id] = Object.assign({ cxHead: 'Property', cxTitle: 'Key facts', cxTime: 'Value', cxWhy: 'Note', scene: cryptoScene }, o);
-}
-const cryptoMine = (hint, parse) => ({
-  id: 'mine', label: '✎ Use my values', cls: 'find', needs: ['text'], instant: true,
-  run(m, a, emit) { const r = parse(a.text); if (r.error) return emit(r.error, { err: true }, null); Object.assign(m, r, { last: null }); emit('Your values are loaded. Press a ▶ button.', {}, null); }
-});
-
-/* ============================ S-DES ============================ */
-const SD = {
-  P10: [3, 5, 2, 7, 4, 10, 1, 9, 8, 6], P8: [6, 3, 7, 4, 8, 5, 10, 9], IP: [2, 6, 3, 1, 4, 8, 5, 7], IPI: [4, 1, 3, 5, 7, 2, 8, 6],
-  EP: [4, 1, 2, 3, 2, 3, 4, 1], P4: [2, 4, 3, 1],
-  S0: [[1, 0, 3, 2], [3, 2, 1, 0], [0, 2, 1, 3], [3, 1, 3, 2]], S1: [[0, 1, 2, 3], [2, 0, 1, 3], [3, 0, 1, 0], [2, 1, 0, 3]]
-};
-function sdesKeys(key) {
-  const K = bitsOf(key), p10 = permB(K, SD.P10);
-  const l1 = lsB(p10.slice(0, 5), 1), r1 = lsB(p10.slice(5), 1);
-  const k1 = permB(l1.concat(r1), SD.P8);
-  const l2 = lsB(l1, 2), r2 = lsB(r1, 2);
-  const k2 = permB(l2.concat(r2), SD.P8);
-  return { K, p10, l1, r1, k1, l2, r2, k2 };
-}
-function sdesRun(bits, ka, kb) {
-  const ip = permB(bits, SD.IP);
-  const f = (L, R, k) => {
-    const ep = permB(R, SD.EP), x = xorB(ep, k);
-    const a = x.slice(0, 4), b = x.slice(4);
-    const r0 = bval([a[0], a[3]]), c0 = bval([a[1], a[2]]), r1 = bval([b[0], b[3]]), c1 = bval([b[1], b[2]]);
-    const s = toBits(SD.S0[r0][c0], 2).concat(toBits(SD.S1[r1][c1], 2));
-    const p4 = permB(s, SD.P4);
-    return { L, R, ep, x, a, b, r0, c0, r1, c1, s, p4, nl: xorB(L, p4) };
-  };
-  const f1 = f(ip.slice(0, 4), ip.slice(4), ka);
-  const sw = f1.R.concat(f1.nl);
-  const f2 = f(sw.slice(0, 4), sw.slice(4), kb);
-  const pre = f2.nl.concat(f2.R);
-  return { ip, f1, sw, f2, pre, out: permB(pre, SD.IPI) };
-}
-const permStep = (emit, msg, inK, inLab, inBits, outK, outLab, table, tag, fm, extra) =>
-  emit(msg, {
-    rows: (extra || []).concat([{ k: inK, label: inLab, cells: inBits }, { k: outK, label: outLab, cells: permB(inBits, table), dy: 112, sub: sub(table) }]),
-    lines: table.map((t, i) => [inK, t - 1, outK, i]), fm
-  }, tag);
-
-function sdesFk(emit, F, keyName, kBits, rnd) {
-  const tag = rnd === 1 ? 'f1' : 'f2';
-  permStep(emit, `Round ${rnd}: expand the right half R = ${F.R.join('')} from 4 to 8 bits with E/P.`, 'R', 'R (4 bits)', F.R, 'EP', 'E/P(R)', SD.EP, tag,
-    'E/P = (4 1 2 3 2 3 4 1)  — some bits are used twice', [{ k: 'L', label: 'L (4 bits)', cells: F.L, note: 'L waits for now' }]);
-  emit(`XOR the expanded bits with ${keyName}.`, {
-    rows: [{ k: 'EP', label: 'E/P(R)', cells: F.ep }, { k: 'KK', label: keyName, cells: kBits, cls: 'piv' }, { k: 'X', label: 'E/P(R) ⊕ ' + keyName, cells: F.x, dy: 70 }],
-    fm: 'XOR rule:  0⊕0 = 0,  1⊕1 = 0,  0⊕1 = 1,  1⊕0 = 1'
-  }, tag);
-  const sRow = (k, bitsA, rr, cc, box, name, out) => emit(
-    `${name}: row = bits 1 & 4 = ${bitsA[0]}${bitsA[3]} = ${rr},  column = bits 2 & 3 = ${bitsA[1]}${bitsA[2]} = ${cc}  →  ${name}[${rr}][${cc}] = ${box[rr][cc]} = ${out}`,
-    {
-      rows: [{ k: 'X', label: 'E/P(R) ⊕ ' + keyName, cells: F.x, hl: k === 'S0' ? { 0: 'lf', 3: 'lf', 1: 'rt', 2: 'rt' } : { 4: 'lf', 7: 'lf', 5: 'rt', 6: 'rt' } },
-        { k: 'SO', label: name + ' output', cells: out.split(''), dy: 70, cls: 'new' }],
-      grids: [{ k: k, x: 600, y: 14, title: name + ' box', data: box, hl: [[rr, cc]] }],
-      fm: `${name}[row][col]:  row = (b1 b4)₂ = ${rr},  col = (b2 b3)₂ = ${cc}  →  ${box[rr][cc]} = ${out}₂`
-    }, tag);
-  sRow('S0', F.a, F.r0, F.c0, SD.S0, 'S0', F.s.slice(0, 2).join(''));
-  sRow('S1', F.b, F.r1, F.c1, SD.S1, 'S1', F.s.slice(2).join(''));
-  permStep(emit, 'Join the two 2-bit outputs and permute them with P4. This is F(R, ' + keyName + ').', 'S', 'S0 ‖ S1', F.s, 'P4', 'P4 → F(R,' + keyName + ')', SD.P4, tag, 'P4 = (2 4 3 1)');
-  emit(`New left half = L ⊕ F(R, ${keyName}) = ${F.nl.join('')}. The right half R stays the same.`, {
-    rows: [{ k: 'L', label: 'L', cells: F.L }, { k: 'P4', label: 'F(R,' + keyName + ')', cells: F.p4, cls: 'piv' }, { k: 'NL', label: 'L ⊕ F', cells: F.nl, dy: 70, cls: 'new' }, { k: 'R', label: 'R (unchanged)', cells: F.R }],
-    fm: `f<sub>K</sub>(L, R) = ( L ⊕ F(R, ${keyName}),  R ) = ( ${F.nl.join('')}, ${F.R.join('')} )`
-  }, tag);
-}
-
-function sdesCipher(m, emit, dec) {
-  const ks = sdesKeys(m.key);
-  const input = dec ? (m.last || sdesRun(bitsOf(m.pt), ks.k1, ks.k2).out) : bitsOf(m.pt);
-  const [ka, kb, na, nb] = dec ? [ks.k2, ks.k1, 'K2', 'K1'] : [ks.k1, ks.k2, 'K1', 'K2'];
-  const r = sdesRun(input, ka, kb);
-  const word = dec ? 'Ciphertext' : 'Plaintext';
-  emit(`${dec ? 'Decryption' : 'Encryption'} uses the sub-keys in ${dec ? 'REVERSE order: K2 first, then K1' : 'order: K1 first, then K2'}.`, {
-    rows: [{ k: 'IN', label: word, cells: input }, { k: 'K1', label: 'K1', cells: ks.k1, cls: 'piv', dy: 70 }, { k: 'K2', label: 'K2', cells: ks.k2, cls: 'piv' }],
-    fm: dec ? 'P = IP⁻¹( f<sub>K1</sub>( SW( f<sub>K2</sub>( IP(C) ) ) ) )' : 'C = IP⁻¹( f<sub>K2</sub>( SW( f<sub>K1</sub>( IP(P) ) ) ) )'
-  }, 'start');
-  permStep(emit, 'Initial Permutation (IP) mixes the 8 input bits.', 'IN', word, input, 'IP', 'IP(' + word[0] + ')', SD.IP, 'ip', 'IP = (2 6 3 1 4 8 5 7)');
-  emit(`Split into L = ${r.ip.slice(0, 4).join('')} and R = ${r.ip.slice(4).join('')}.`, {
-    rows: [{ k: 'IP', label: 'IP(' + word[0] + ')', cells: r.ip, gap: 4 }, { k: 'L', label: 'L', cells: r.f1.L, dy: 80 }, { k: 'R', label: 'R', cells: r.f1.R, same: true, x: 420 }]
-  }, 'ip');
-  sdesFk(emit, r.f1, na, ka, 1);
-  emit('SW (switch): swap the two halves so the other half is processed in round 2.', {
-    rows: [{ k: 'NL', label: 'Before SW', cells: r.f1.nl.concat(r.f1.R), gap: 4 }, { k: 'SW', label: 'After SW', cells: r.sw, gap: 4, dy: 112 }],
-    lines: [0, 1, 2, 3].map(i => ['NL', i, 'SW', i + 4]).concat([0, 1, 2, 3].map(i => ['NL', i + 4, 'SW', i])), fm: 'SW(L, R) = (R, L)'
-  }, 'sw');
-  sdesFk(emit, r.f2, nb, kb, 2);
-  permStep(emit, 'Final step: inverse initial permutation IP⁻¹.', 'PRE', 'f<sub>' + nb + '</sub> output', r.pre, 'OUT', dec ? 'Plaintext' : 'Ciphertext', SD.IPI, 'ipi', 'IP⁻¹ = (4 1 3 5 7 2 8 6)  — undoes IP');
-  if (!dec) m.last = r.out;
-  const ok = dec ? r.out.join('') === m.pt : null;
-  emit(dec ? `Decrypted: ${r.out.join('')} ${ok ? '= the original plaintext ✅' : ''}` : `Ciphertext = ${r.out.join('')}. Press "◀ Decrypt" to turn it back.`, {
-    rows: [{ k: 'IN', label: word, cells: input }, { k: 'OUT', label: dec ? 'Plaintext' : 'Ciphertext', cells: r.out, cls: 'new', dy: 70 }]
-  }, null);
-}
-
-cryptoDef('sdes', {
-  name: 'S-DES (Simplified DES)', icon: '🔒', textLabel: 'Plaintext (8 bits), Key (10 bits)', textHint: 'e.g.  10010111, 1010000010',
-  tag: 'SYMMETRIC cipher: the same secret key encrypts and decrypts. S-DES is the teaching version of DES — 8-bit blocks, a 10-bit key, two Feistel rounds.',
-  use: 'Real DES used 64-bit blocks, a 56-bit key and 16 rounds (now replaced by AES)',
-  hello: 'Start with "🔑 Key generation", then "▶ Encrypt", then "◀ Decrypt". Every permutation draws arrows from the input bit to its new position.',
-  badges: () => [['Block', '8 bits'], ['Key', '10 bits'], ['Rounds', '2'], ['Type', 'Symmetric']],
-  cx: () => [['Type', 'Symmetric', 'one shared secret key'], ['Structure', 'Feistel', 'f<sub>K</sub> → SW → f<sub>K</sub>'], ['Block size', '8 bits', ''], ['Key size', '10 bits', '→ two 8-bit sub-keys K1, K2'], ['S-boxes', 'S0, S1', 'the only non-linear part'], ['Decryption', 'Same steps', 'with K2 first, then K1']],
-  init: () => ({ pt: '10010111', key: '1010000010', last: null }),
-  idle: m => ({ rows: [{ k: 'IN', label: 'Plaintext', cells: bitsOf(m.pt) }, { k: 'KEY', label: 'Key (10 bits)', cells: bitsOf(m.key), cls: 'piv', dy: 70 }], fm: 'Press 🔑 Key generation to create K1 and K2 from this key.' }),
-  ops: [
-    {
-      id: 'keys', label: '🔑 Key generation', cls: 'go',
-      code: ['def generate_keys(key10):', '@p10|    k = P10(key10)                     # permute 10 bits', '@split|    left, right = k[:5], k[5:]', '@ls1|    left, right = LS1(left), LS1(right) # circular left shift by 1', '@k1|    K1 = P8(left + right)              # pick and permute 8 of 10', '@ls2|    left, right = LS2(left), LS2(right) # shift by 2 more', '@k2|    K2 = P8(left + right)', '    return K1, K2'],
-      run(m, a, emit) {
-        const k = sdesKeys(m.key);
-        permStep(emit, 'Step 1: P10 rearranges the 10 key bits.', 'KEY', 'Key (10 bits)', k.K, 'P10', 'P10(key)', SD.P10, 'p10', 'P10 = (3 5 2 7 4 10 1 9 8 6):  output bit i = input bit P10[i]');
-        emit('Step 2: split into two 5-bit halves.', { rows: [{ k: 'P10', label: 'P10(key)', cells: k.p10, gap: 5 }, { k: 'LA', label: 'Left 5', cells: k.p10.slice(0, 5), dy: 80 }, { k: 'RA', label: 'Right 5', cells: k.p10.slice(5), same: true, x: 520 }] }, 'split');
-        emit('Step 3: LS-1 — circular left shift of each half by 1 (the first bit moves to the end).', {
-          rows: [{ k: 'LA', label: 'Left 5', cells: k.p10.slice(0, 5) }, { k: 'RA', label: 'Right 5', cells: k.p10.slice(5), same: true, x: 520 }, { k: 'LB', label: 'LS-1', cells: k.l1, dy: 112 }, { k: 'RB', label: 'LS-1', cells: k.r1, same: true, x: 520 }],
-          lines: [0, 1, 2, 3, 4].map(j => ['LA', (j + 1) % 5, 'LB', j]).concat([0, 1, 2, 3, 4].map(j => ['RA', (j + 1) % 5, 'RB', j])), fm: 'LS-1:  b1 b2 b3 b4 b5  →  b2 b3 b4 b5 b1'
-        }, 'ls1');
-        permStep(emit, 'Step 4: P8 picks 8 of the 10 bits → K1.', 'LR1', 'LS-1 result', k.l1.concat(k.r1), 'K1', 'K1', SD.P8, 'k1', 'P8 = (6 3 7 4 8 5 10 9) — bits 1 and 2 are dropped');
-        emit('Step 5: LS-2 — shift each half 2 more places (starting from the LS-1 result).', {
-          rows: [{ k: 'LB', label: 'LS-1', cells: k.l1 }, { k: 'RB', label: 'LS-1', cells: k.r1, same: true, x: 520 }, { k: 'LC', label: 'LS-2', cells: k.l2, dy: 112 }, { k: 'RC', label: 'LS-2', cells: k.r2, same: true, x: 520 }],
-          lines: [0, 1, 2, 3, 4].map(j => ['LB', (j + 2) % 5, 'LC', j]).concat([0, 1, 2, 3, 4].map(j => ['RB', (j + 2) % 5, 'RC', j])), fm: 'LS-2:  b1 b2 b3 b4 b5  →  b3 b4 b5 b1 b2'
-        }, 'ls2');
-        permStep(emit, 'Step 6: P8 again → K2.', 'LR2', 'LS-2 result', k.l2.concat(k.r2), 'K2', 'K2', SD.P8, 'k2', 'P8 = (6 3 7 4 8 5 10 9)');
-        emit(`Keys ready: K1 = ${k.k1.join('')},  K2 = ${k.k2.join('')} ✅`, { rows: [{ k: 'KEY', label: 'Key (10 bits)', cells: k.K }, { k: 'K1', label: 'K1', cells: k.k1, cls: 'new', dy: 70 }, { k: 'K2', label: 'K2', cells: k.k2, cls: 'new' }] }, null);
-      }
-    },
-    {
-      id: 'enc', label: '▶ Encrypt', cls: 'add',
-      code: ['def encrypt(P, K1, K2):', '@start|    # C = IP⁻¹( fK2( SW( fK1( IP(P) ) ) ) )', '@ip|    L, R = split(IP(P))', '@f1|    L = L ^ F(R, K1)          # round 1', '@sw|    L, R = R, L                # SW: switch halves', '@f2|    L = L ^ F(R, K2)          # round 2', '@ipi|    return IP_inverse(L + R)', '', 'def F(R, K):', '    x = EP(R) ^ K', '    s = S0(x[:4]) + S1(x[4:])   # row = b1b4, col = b2b3', '    return P4(s)'],
-      run(m, a, emit) { sdesCipher(m, emit, false); }
-    },
-    {
-      id: 'dec', label: '◀ Decrypt', cls: 'rem',
-      code: ['def decrypt(C, K1, K2):', '@start|    # P = IP⁻¹( fK1( SW( fK2( IP(C) ) ) ) )   same steps, keys reversed', '@ip|    L, R = split(IP(C))', '@f1|    L = L ^ F(R, K2)          # round 1 uses K2', '@sw|    L, R = R, L', '@f2|    L = L ^ F(R, K1)          # round 2 uses K1', '@ipi|    return IP_inverse(L + R)'],
-      run(m, a, emit) { sdesCipher(m, emit, true); }
-    },
-    cryptoMine('', t => {
-      const p = t.split(/[\s,;]+/).filter(Boolean);
-      if (p.length !== 2 || !/^[01]{8}$/.test(p[0]) || !/^[01]{10}$/.test(p[1])) return { error: 'Type 8 plaintext bits and 10 key bits, e.g.  10010111, 1010000010' };
-      return { pt: p[0], key: p[1] };
-    }),
-    { id: 'rand', label: '🎲 Random', cls: 'misc', instant: true, run(m, a, emit) { m.pt = toBits(rnd(0, 255), 8).join(''); m.key = toBits(rnd(0, 1023), 10).join(''); m.last = null; emit('New random plaintext and key.', {}, null); } },
-    { id: 'ex', label: '↺ Example', cls: 'misc', instant: true, run(m, a, emit) { Object.assign(m, S.sdes.init()); emit('Textbook example: P = 10010111, key = 1010000010 → C = 00111000.', {}, null); } }
-  ]
-});
-
-/* ============================ S-AES ============================ */
-const SA = { S: [9, 4, 10, 11, 13, 1, 8, 5, 6, 2, 0, 3, 12, 14, 15, 7], SI: [10, 5, 9, 11, 1, 7, 8, 15, 6, 0, 2, 3, 12, 4, 13, 14] };
-const gmul = (a, b) => { let p = 0; for (let i = 0; i < 4; i++) { if (b & 1) p ^= a; b >>= 1; a <<= 1; if (a & 16) a ^= 0x13; } return p & 15; };
-const nibs = v => [(v >> 12) & 15, (v >> 8) & 15, (v >> 4) & 15, v & 15];   // n0 n1 n2 n3
-const unnib = n => (n[0] << 12) | (n[1] << 8) | (n[2] << 4) | n[3];
-const sboxGrid = t => [0, 1, 2, 3].map(r => [0, 1, 2, 3].map(c => hx(t[r * 4 + c])));
-const sPos = n => [n >> 2, n & 3];
-function saesKeys(key) {
-  const rot = w => ((w & 15) << 4) | (w >> 4), sw = w => (SA.S[w >> 4] << 4) | SA.S[w & 15];
-  const w0 = key >> 8, w1 = key & 255;
-  const g1 = sw(rot(w1)), w2 = w0 ^ 0x80 ^ g1, w3 = w2 ^ w1;
-  const g2 = sw(rot(w3)), w4 = w2 ^ 0x30 ^ g2, w5 = w4 ^ w3;
-  return { w0, w1, w2, w3, w4, w5, r1: rot(w1), g1, r3: rot(w3), g2, K0: key, K1: (w2 << 8) | w3, K2: (w4 << 8) | w5 };
-}
-const b8 = v => toBits(v, 8), b16 = v => toBits(v, 16);
-
-function saesKeyRun(m, emit) {
-  const k = saesKeys(m.key);
-  const row = (kk, label, v, extra) => Object.assign({ k: kk, label, cells: b8(v), gap: 4, note: '0x' + hx(v).padStart(2, '0') }, extra || {});
-  emit('Split the 16-bit key into two 8-bit words w0 and w1.', { rows: [{ k: 'KEY', label: 'Key', cells: b16(m.key), gap: 4 }, row('w0', 'w0', k.w0, { dy: 70 }), row('w1', 'w1', k.w1)], fm: 'K0 = w0 ‖ w1  (the first round key is the key itself)' }, 'split');
-  emit('g(w1): RotNib swaps the two nibbles, then SubNib puts each nibble through the S-box.', {
-    rows: [row('w1', 'w1', k.w1), row('R1', 'RotNib(w1)', k.r1, { dy: 112 }), row('G1', 'SubNib(RotNib(w1))', k.g1)],
-    lines: [0, 1, 2, 3].map(i => ['w1', i, 'R1', i + 4]).concat([0, 1, 2, 3].map(i => ['w1', i + 4, 'R1', i])),
-    grids: [{ k: 'SB', x: 640, y: 14, title: 'S-box', data: sboxGrid(SA.S), rowLab: ['00', '01', '10', '11'], colLab: ['00', '01', '10', '11'], hl: [sPos(k.r1 >> 4), sPos(k.r1 & 15)] }],
-    fm: 'S-box: row = first 2 bits of the nibble, column = last 2 bits'
-  }, 'g');
-  emit(`w2 = w0 ⊕ RCON1 ⊕ SubNib(RotNib(w1)) = ${hx(k.w2).padStart(2, '0')}`, {
-    rows: [row('w0', 'w0', k.w0), row('RC1', 'RCON1', 0x80, { cls: 'piv' }), row('G1', 'SubNib(RotNib(w1))', k.g1), row('w2', 'w2', k.w2, { cls: 'new', dy: 70 })], fm: 'w2 = w0 ⊕ 1000 0000 ⊕ SubNib(RotNib(w1))'
-  }, 'w2');
-  emit(`w3 = w2 ⊕ w1 = ${hx(k.w3).padStart(2, '0')}.  So K1 = w2 ‖ w3 = ${hx(k.K1).padStart(4, '0')}.`, { rows: [row('w2', 'w2', k.w2), row('w1', 'w1', k.w1), row('w3', 'w3', k.w3, { cls: 'new', dy: 70 })], fm: 'w3 = w2 ⊕ w1' }, 'w3');
-  emit(`w4 = w2 ⊕ RCON2 ⊕ SubNib(RotNib(w3)) = ${hx(k.w4).padStart(2, '0')}`, {
-    rows: [row('w2', 'w2', k.w2), row('RC2', 'RCON2', 0x30, { cls: 'piv' }), row('G2', 'SubNib(RotNib(w3))', k.g2), row('w4', 'w4', k.w4, { cls: 'new', dy: 70 })],
-    grids: [{ k: 'SB', x: 640, y: 14, title: 'S-box', data: sboxGrid(SA.S), rowLab: ['00', '01', '10', '11'], colLab: ['00', '01', '10', '11'], hl: [sPos(k.r3 >> 4), sPos(k.r3 & 15)] }],
-    fm: 'w4 = w2 ⊕ 0011 0000 ⊕ SubNib(RotNib(w3))'
-  }, 'w4');
-  emit(`w5 = w4 ⊕ w3 = ${hx(k.w5).padStart(2, '0')}.  Round keys are ready ✅`, {
-    rows: [row('w4', 'w4', k.w4), row('w3', 'w3', k.w3), row('w5', 'w5', k.w5, { cls: 'new', dy: 70 }),
-      { k: 'K0', label: 'K0 = w0‖w1', cells: b16(k.K0), gap: 4, dy: 70, cls: 'piv' }, { k: 'K1', label: 'K1 = w2‖w3', cells: b16(k.K1), gap: 4, cls: 'piv' }, { k: 'K2', label: 'K2 = w4‖w5', cells: b16(k.K2), gap: 4, cls: 'piv' }],
-    fm: 'w5 = w4 ⊕ w3'
-  }, 'w5');
-  return k;
-}
-
-function saesCipher(m, emit, dec) {
-  const k = saesKeys(m.key);
-  const encOut = (() => { let s = nibs(m.pt), K = [nibs(k.K0), nibs(k.K1), nibs(k.K2)];
-    const ark = (a, b) => a.map((x, i) => x ^ b[i]), sub4 = a => a.map(x => SA.S[x]), sh = a => [a[0], a[3], a[2], a[1]];
-    const mix = a => [a[0] ^ gmul(4, a[1]), gmul(4, a[0]) ^ a[1], a[2] ^ gmul(4, a[3]), gmul(4, a[2]) ^ a[3]];
-    s = ark(s, K[0]); s = ark(mix(sh(sub4(s))), K[1]); s = ark(sh(sub4(s)), K[2]); return unnib(s); })();
-  let s = nibs(dec ? (m.last != null ? m.last : encOut) : m.pt);
-  const start = s.slice(), word = dec ? 'Ciphertext' : 'Plaintext';
-  const A = 40, OP = 245, Bx = 285, EQ = 490, Cx = 530;
-  const show = (msg, left, lt, opTxt, mid, mt, right, rt, tag, fm, extra) => emit(msg, Object.assign({
-    mats: [{ k: 'A', x: A, y: 10, title: lt, n: left }].concat(mid ? [{ k: 'B', x: Bx, y: 10, title: mt, n: mid, hl: { 0: 'piv', 1: 'piv', 2: 'piv', 3: 'piv' } }] : []).concat([{ k: 'C', x: mid ? Cx : Bx, y: 10, title: rt, n: right, hl: { 0: 'new', 1: 'new', 2: 'new', 3: 'new' } }]),
-    texts: mid ? [{ k: 'o1', x: OP, y: 76, html: opTxt }, { k: 'o2', x: EQ, y: 76, html: '=' }] : [{ k: 'o1', x: OP, y: 76, html: opTxt }], fm
-  }, extra || {}), tag);
-  const ark = (key, kn, tag) => { const r = s.map((x, i) => x ^ key[i]); show(`AddRoundKey with ${kn}: XOR every nibble of the state with the key.`, s, 'State', '⊕', key, kn, r, 'New state', tag, 'AddRoundKey:  s′ = s ⊕ K   (nibble by nibble)'); s = r; };
-  const nsub = (inv, tag) => {
-    const t = inv ? SA.SI : SA.S, r = s.map(x => t[x]);
-    show(`${inv ? 'InvNibbleSub' : 'NibbleSub'}: replace each nibble using the ${inv ? 'inverse ' : ''}S-box.`, s, 'State', '→', null, '', r, 'New state', tag,
-      s.map((x, i) => `${inv ? 'S⁻¹' : 'S'}[${hx(x)}] = ${hx(r[i])}`).join(',   '),
-      { grids: [{ k: 'SB', x: 800, y: 4, title: inv ? 'Inverse S-box' : 'S-box', data: sboxGrid(t), rowLab: ['00', '01', '10', '11'], colLab: ['00', '01', '10', '11'], hl: s.map(sPos) }] });
-    s = r;
-  };
-  const shift = (tag, inv) => { const r = [s[0], s[3], s[2], s[1]];
-    emit(`${inv ? 'InvShiftRow' : 'ShiftRow'}: the top row stays, the two nibbles of the BOTTOM row swap places.`, {
-      mats: [{ k: 'A', x: A, y: 10, title: 'State', n: s, hl: { 1: 'swp', 3: 'swp' } }, { k: 'C', x: Bx, y: 10, title: 'New state', n: r, hl: { 1: 'new', 3: 'new' } }],
-      texts: [{ k: 'o1', x: OP, y: 76, html: '→' }], fm: 'ShiftRow:  [s0 s2 ; s1 s3]  →  [s0 s2 ; s3 s1]   (it is its own inverse)'
-    }, tag); s = r; };
-  const mix = (inv, tag) => {
-    const [a, b] = inv ? [9, 2] : [1, 4];
-    const r = [gmul(a, s[0]) ^ gmul(b, s[1]), gmul(b, s[0]) ^ gmul(a, s[1]), gmul(a, s[2]) ^ gmul(b, s[3]), gmul(b, s[2]) ^ gmul(a, s[3])];
-    const t = (x, y, i) => `${a}·${hx(s[x])} ⊕ ${b}·${hx(s[y])} = ${hx(r[i])}`;
-    emit(`${inv ? 'InvMixColumns' : 'MixColumns'}: multiply each column by the matrix [${a} ${b}; ${b} ${a}] in GF(2⁴).`, {
-      mats: [{ k: 'M', x: A, y: 10, title: 'Constant matrix', n: [a, b, b, a], raw: true, hl: { 0: 'piv', 1: 'piv', 2: 'piv', 3: 'piv' } }, { k: 'A', x: Bx, y: 10, title: 'State', n: s }, { k: 'C', x: Cx, y: 10, title: 'New state', n: r, hl: { 0: 'new', 1: 'new', 2: 'new', 3: 'new' } }],
-      texts: [{ k: 'o1', x: OP, y: 76, html: '×' }, { k: 'o2', x: EQ, y: 76, html: '=' }],
-      fm: `s0′=${t(0, 1, 0)}  s1′=${b}·${hx(s[0])} ⊕ ${a}·${hx(s[1])} = ${hx(r[1])}  s2′=${t(2, 3, 2)}  s3′=${b}·${hx(s[2])} ⊕ ${a}·${hx(s[3])} = ${hx(r[3])}   (mod x⁴+x+1)`
-    }, tag); s = r; };
-  emit(`${word} ${hx(unnib(s)).padStart(4, '0')} is written as a 2×2 matrix of nibbles (4 bits each), column by column.`, {
-    rows: [{ k: 'IN', label: word, cells: b16(unnib(s)), gap: 4, x: 210 }],
-    mats: [{ k: 'A', x: 260, y: 80, title: 'State matrix', n: s }],
-    fm: 'nibbles n0 n1 n2 n3  →  [ n0  n2 ]<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ n1  n3 ]'
-  }, 'start');
-  const K = [nibs(k.K0), nibs(k.K1), nibs(k.K2)];
-  if (!dec) {
-    ark(K[0], 'K0', 'r0');
-    nsub(false, 'r1'); shift('r1'); mix(false, 'r1'); ark(K[1], 'K1', 'r1');
-    nsub(false, 'r2'); shift('r2'); ark(K[2], 'K2', 'r2');
-    m.last = unnib(s);
-  } else {
-    ark(K[2], 'K2', 'r0');
-    shift('r1', true); nsub(true, 'r1'); ark(K[1], 'K1', 'r1'); mix(true, 'r1');
-    shift('r2', true); nsub(true, 'r2'); ark(K[0], 'K0', 'r2');
+    return `<div class="cx-row ${o.cls || ''}"><span class="cx-rl">${o.label || ''}</span><span class="cx-tiles">${h}</span>` +
+      (o.note ? `<span class="cx-note" style="--d:${d0 + bits.length * step + 2}">${o.note}</span>` : '') + '</div>';
   }
-  const out = unnib(s), ok = dec && out === m.pt;
-  emit(dec ? `Decrypted: ${hx(out).padStart(4, '0')} ${ok ? '= the original plaintext ✅' : ''}` : `Ciphertext = ${hx(out).padStart(4, '0')}. Press "◀ Decrypt" to turn it back.`, {
-    rows: [{ k: 'IN', label: word, cells: b16(unnib(start)), gap: 4 }, { k: 'OUT', label: dec ? 'Plaintext' : 'Ciphertext', cells: b16(out), gap: 4, cls: 'new', dy: 70 }]
-  }, null);
-}
+  const bar = (lab, d, w) => `<div class="cx-bar"><span>${lab}</span><i style="--d:${d};--w:${w || 300}px"></i></div>`;
+  function xorRows(a, b, la, lb, lr, o) {
+    o = o || {};
+    const g = o.group || 4, r = X(a, b), n = a.length;
+    return tiles(a, { label: la, group: g, step: .5 }) +
+      tiles(b, { label: lb, group: g, t: 'key', cls: 'drop', d0: n * .5 + 2, step: .5 }) +
+      bar('XOR ⊕', n + 4, n * 35 + (n / g - 1) * 15) +
+      tiles(r, { label: lr, group: g, t: 'res', d0: n + 6, step: 1, note: o.note }) +
+      `<div class="cx-legend cx-a" style="--d:${n * .6 + 6}">Rule: same bits → 0,  different bits → 1   (0⊕0=0 · 1⊕1=0 · 0⊕1=1 · 1⊕0=1)</div>`;
+  }
+  const cell = (n, txt, d, cls, mx) => `<div class="cx-cell ${cls || ''}" style="--d:${d};${mx ? `--dx:${mx[0]}px;--dy:${mx[1]}px` : ''}"><small>${n}</small>${txt}</div>`;
+  function matrix(N, o) {   /* N = [N0, N1, N2, N3]; shown as [N0 N2 ; N1 N3] */
+    o = o || {};
+    const c = i => cell(o.names ? o.names[i] : 'N' + i, N[i], (o.d0 || 0) + [0, 2, 1, 3][i], (o.cls || {})[i], (o.mv || {})[i]);
+    return `<div class="cx-mat">${o.title ? `<div class="cx-mt">${o.title}</div>` : ''}<div class="cx-grid">${c(0)}${c(2)}${c(1)}${c(3)}</div></div>`;
+  }
+  const arrow = (d, s) => `<div class="cx-arrow" style="--d:${d}">${s || '→'}</div>`;
+  const lines = (arr, d0) => arr.map((l, i) => `<div class="cx-line ${l.c || ''}" style="--d:${(d0 || 0) + i}">${l.t || l}</div>`).join('');
+  const card = (lab, val, cls, d) => `<div class="cx-card ${cls || ''}" style="--d:${d || 0}"><small>${lab}</small><b>${val}</b></div>`;
+  function table(head, rows, o) {
+    o = o || {};
+    return `<table class="cx-tbl"><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr>` +
+      rows.map((r, i) => `<tr class="${(o.cls || [])[i] || ''}" style="--d:${(o.d0 || 0) + i}">${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('') + '</table>';
+  }
+  function ladder(n) {   /* repeated division by 2, remainders on the right */
+    let h = '', d = 0, v = n;
+    const rows = [];
+    while (v > 1) { rows.push([2, v, v % 2]); v = Math.floor(v / 2); }
+    rows.forEach(r => { h += `<div class="dv" style="--d:${d}">2</div><div class="vl" style="--d:${d}">${r[1]}</div><div class="rm" style="--d:${d}">${r[2]}</div>`; d++; });
+    h += `<div style="--d:${d}"></div><div style="--d:${d}">${v}</div><div class="rm" style="--d:${d}">${v}</div>`;
+    return { html: `<div class="cx-ladder">${h}</div>`, n: d + 1 };
+  }
+  function factorLadder(n) {   /* prime factorisation ladder like the notes */
+    const rows = []; let v = n, p = 2;
+    while (v > 1) { if (v % p === 0) { rows.push([p, v]); v /= p; } else p++; }
+    let h = '';
+    rows.forEach((r, i) => { h += `<div class="dv" style="--d:${i}">${r[0]}</div><div class="vl" style="--d:${i}">${r[1]}</div><div style="--d:${i}"></div>`; });
+    h += `<div style="--d:${rows.length}"></div><div style="--d:${rows.length}">1</div><div></div>`;
+    return { html: `<div class="cx-ladder">${h}</div>`, f: rows.map(r => r[0]) };
+  }
+  function longDiv(num, n) {   /* num and n as BigInt: shows  n ) num  like the notes */
+    const qv = num / n, prod = qv * n, r = num - prod;
+    return { html: `<div class="cx-ldiv"><div style="--d:1"></div><div class="top" style="--d:1">${qv}</div>
+      <div class="dv" style="--d:0">${n}</div><div style="--d:0">${num}</div>
+      <div style="--d:2"></div><div class="sub" style="--d:2">${prod}</div>
+      <div style="--d:3"></div><div class="rem" style="--d:3">${r}</div></div>`, r };
+  }
+  const placeTable = (chars, d0) => table(['char', 'ASCII', '128', '64', '32', '16', '8', '4', '2', '1'],
+    chars.map(c => { const b = B8(c.charCodeAt(0)); return [`<b style="color:#fff">${esc2(c)}</b>`, c.charCodeAt(0)].concat(b.split('').map(x => x === '1' ? '<span style="color:#22d3ee">1</span>' : '0')); }), { d0: d0 || 0 });
+  const sumOf = b => { const parts = []; b.split('').forEach((x, i) => { if (x === '1') parts.push(2 ** (7 - i)); }); return parts.join(' + ') + ' = ' + parseInt(b, 2); };
+  const say = s => s;
 
-cryptoDef('saes', {
-  name: 'S-AES (Simplified AES)', icon: '🧱', textLabel: 'Plaintext, Key (4 hex digits or 16 bits each)', textHint: 'e.g.  6F6B, A73B',
-  tag: 'SYMMETRIC cipher on 16-bit blocks. The block is split into 4 NIBBLES (4 bits each) arranged in a 2×2 matrix, then mixed for 2 rounds.',
-  use: 'Real AES works the same way on 128-bit blocks (a 4×4 matrix of bytes) with 10–14 rounds',
-  hello: 'Start with "🔑 Key expansion", then "▶ Encrypt", then "◀ Decrypt". Each box shows a nibble in binary with its hex value below.',
-  badges: () => [['Block', '16 bits'], ['Key', '16 bits'], ['Rounds', '2'], ['Type', 'Symmetric']],
-  cx: () => [['Type', 'Symmetric', 'one shared secret key'], ['Structure', 'SPN', 'substitution–permutation network'], ['State', '2×2 nibbles', '4 bits each'], ['Round 1', 'Sub·Shift·Mix·Add', ''], ['Round 2', 'Sub·Shift·Add', 'no MixColumns in the last round'], ['Field', 'GF(2⁴)', 'mod x⁴ + x + 1']],
-  init: () => ({ pt: 0x6F6B, key: 0xA73B, last: null }),
-  idle: m => ({ rows: [{ k: 'IN', label: 'Plaintext', cells: b16(m.pt), gap: 4, note: '0x' + hx(m.pt).padStart(4, '0') }, { k: 'KEY', label: 'Key', cells: b16(m.key), gap: 4, cls: 'piv', dy: 70, note: '0x' + hx(m.key).padStart(4, '0') }], fm: 'Press 🔑 Key expansion to make the round keys K0, K1, K2.' }),
-  ops: [
-    {
-      id: 'keys', label: '🔑 Key expansion', cls: 'go',
-      code: ['def expand_key(key16):', '@split|    w0, w1 = key16 >> 8, key16 & 0xFF', '@g|    g1 = SubNib(RotNib(w1))', '@w2|    w2 = w0 ^ 0b10000000 ^ g1          # RCON1', '@w3|    w3 = w2 ^ w1', '@w4|    w4 = w2 ^ 0b00110000 ^ SubNib(RotNib(w3))   # RCON2', '@w5|    w5 = w4 ^ w3', '    return (w0,w1), (w2,w3), (w4,w5)   # K0, K1, K2'],
-      run(m, a, emit) { saesKeyRun(m, emit); }
-    },
-    {
-      id: 'enc', label: '▶ Encrypt', cls: 'add',
-      code: ['def encrypt(P, K0, K1, K2):', '@start|    s = to_matrix(P)            # 2x2 nibbles', '@r0|    s = s ^ K0                 # AddRoundKey', '@r1|    s = MixColumns(ShiftRow(NibbleSub(s))) ^ K1   # round 1', '@r2|    s = ShiftRow(NibbleSub(s)) ^ K2               # round 2', '    return to_bits(s)'],
-      run(m, a, emit) { saesCipher(m, emit, false); }
-    },
-    {
-      id: 'dec', label: '◀ Decrypt', cls: 'rem',
-      code: ['def decrypt(C, K0, K1, K2):', '@start|    s = to_matrix(C)', '@r0|    s = s ^ K2', '@r1|    s = InvMixColumns(InvNibbleSub(InvShiftRow(s)) ^ K1)', '@r2|    s = InvNibbleSub(InvShiftRow(s)) ^ K0', '    return to_bits(s)'],
-      run(m, a, emit) { saesCipher(m, emit, true); }
-    },
-    cryptoMine('', t => {
-      const p = t.split(/[\s,;]+/).filter(Boolean), val = x => (/^[0-9a-fA-F]{4}$/.test(x) ? parseInt(x, 16) : /^[01]{16}$/.test(x) ? parseInt(x, 2) : null);
-      if (p.length !== 2 || val(p[0]) == null || val(p[1]) == null) return { error: 'Type plaintext and key as 4 hex digits or 16 bits each, e.g.  6F6B, A73B' };
-      return { pt: val(p[0]), key: val(p[1]) };
-    }),
-    { id: 'rand', label: '🎲 Random', cls: 'misc', instant: true, run(m, a, emit) { m.pt = rnd(0, 65535); m.key = rnd(0, 65535); m.last = null; emit('New random plaintext and key.', {}, null); } },
-    { id: 'ex', label: '↺ Example', cls: 'misc', instant: true, run(m, a, emit) { Object.assign(m, S.saes.init()); emit('Textbook example: P = 6F6B, key = A73B → C = 0738.', {}, null); } }
-  ]
-});
+  /* ---------------- concepts (press to read) ---------------- */
+  const CONCEPT = {
+    ascii: ['ASCII code', '<p>Computers store every letter as a number called its <b>ASCII code</b>. Capital letters start at <code>A = 65</code>, so <code>H = 72</code>, <code>I = 73</code>, <code>Y = 89</code>.</p><p>Encryption works on bits, so the first step is always: letter → number → binary.</p>', 'H = 72\nI = 73\nY = 89'],
+    div2: ['Decimal to binary (divide by 2)', '<p>Keep dividing the number by 2 and write the <b>remainder</b> (0 or 1) next to each line. When you reach 1, read the remainders from <b>bottom to top</b>. Add 0s on the left to make 8 bits.</p>', '89 ÷ 2 = 44 r 1\n44 ÷ 2 = 22 r 0\n22 ÷ 2 = 11 r 0\n11 ÷ 2 = 5  r 1\n 5 ÷ 2 = 2  r 1\n 2 ÷ 2 = 1  r 0\n 1\nbottom → top: 1011001 → 01011001'],
+    place: ['Place values (128 64 32 16 8 4 2 1)', '<p>Each of the 8 bit positions has a value. Put a <b>1</b> under the values that add up to your number and <b>0</b> everywhere else. To go back, just add the values that have a 1.</p>', '72 = 64 + 8\n128 64 32 16 8 4 2 1\n  0  1  0  0 1 0 0 0  → 01001000'],
+    split: ['Left half and right half', '<p>The 8-bit block is cut in the middle: the first 4 bits are the <b>Left</b> (L) half and the last 4 bits the <b>Right</b> (R) half. DES always works on the two halves separately.</p>', 'Y = 0101 1001\nL = 0101   R = 1001'],
+    xor: ['XOR (⊕)', '<p>XOR compares two bits: <b>same → 0, different → 1</b>. It is the heart of every cipher because doing XOR with the same key <b>twice gives back the original</b>: <code>(A ⊕ K) ⊕ K = A</code>. That is how the key is "added" during encryption and "removed" during decryption.</p>', '  1001\n⊕ 1000\n= 0001\n  0001 ⊕ 1000 = 1001  (key removed)'],
+    key: ['Secret key', '<p>The <b>key</b> is the secret shared by sender and receiver. DES and AES are <b>symmetric</b>: the same key encrypts and decrypts. Without the key, the bits look random.</p>', ''],
+    swapmid: ['Swap middle bits', '<p>Of the 4 bits <code>b1 b2 b3 b4</code>, the two in the middle trade places: <code>b1 b3 b2 b4</code>. It mixes the bits so the output depends on the input in a less obvious way. Doing it again undoes it.</p>', '0110 → 0 1 1 0 → 0110\n0101 → 0 0 1 1 → 0011'],
+    feistel: ['Round (Feistel structure)', '<p>In each DES round: <b>new left = old right</b>, and <b>new right = old left ⊕ f(old right)</b>, where <code>f</code> = XOR with key, then swap middle bits. Decryption runs the same idea backwards, so nothing needs to be "inverted" — the halves just swap back.</p>', 'L₁ = R₀\nR₁ = L₀ ⊕ f(R₀)'],
+    bin2dec: ['Binary to decimal', '<p>Multiply each bit by its power of 2 and add: <code>0×2⁷ + 1×2⁶ + 0×2⁵ + 1×2⁴ + 1×2³ + 0×2² + 0×2¹ + 1×2⁰</code>. Then look up the letter for that ASCII code.</p>', '01011001 = 64+16+8+1 = 89 = Y'],
+    nibble: ['Nibble', '<p>A <b>nibble</b> is 4 bits (half a byte). Our 16-bit block is broken into 4 nibbles <code>N0 N1 N2 N3</code>. Simplified AES works on nibbles instead of bytes so the numbers stay small.</p>', '0100 1000 0100 1001\nN0   N1   N2   N3'],
+    matrix: ['2×2 state matrix', '<p>The 4 nibbles are arranged <b>column by column</b> in a 2×2 matrix called the <b>state</b>: N0 and N1 go in the first column, N2 and N3 in the second.</p>', '[ N0  N2 ]\n[ N1  N3 ]'],
+    roundkey: ['Add Round key', '<p>The whole state is XORed with a 16-bit <b>round key</b>. This is the only step that uses the secret key. In decryption we XOR with the same round key again, which <b>removes</b> it (because <code>K ⊕ K = 0</code>).</p>', 'state 0100 1000 0100 1001\nkey   1010 0110 1010 0110\n      1110 1110 1110 1111'],
+    swaplast: ['Swap last two bits', '<p>In <b>every</b> nibble the 3rd and 4th bits trade places: <code>b1 b2 b3 b4 → b1 b2 b4 b3</code>. It is its own undo — swapping again restores the nibble.</p>', '1110 → 1101\n1111 → 1111'],
+    swapbottom: ['Swap bottom nibbles', '<p>The two nibbles in the <b>bottom row</b> of the matrix (N1 and N3) change places. The top row stays. Doing it again undoes it.</p>', '[1101 1101]      [1101 1101]\n[1110 1111]  →   [1111 1110]'],
+    mixcol: ['Mix columns', '<p>In each column, the <b>top nibble becomes top ⊕ bottom</b>, and the bottom nibble stays the same. Because the bottom does not change, doing the same XOR again gives the old top back — that is the "Mix XOR column" step in decryption.</p>', 'column: 1101 / 1111\ntop = 1101 ⊕ 1111 = 0010\nnew column: 0010 / 1111'],
+    finalround: ['Final round', '<p>The last round does <b>not</b> use Mix columns ("no step"). It only swaps bits, swaps bottom nibbles and adds the last round key.</p>', ''],
+    undo: ['Decryption = undo in reverse order', '<p>Every encryption step can be undone, so decryption simply undoes the steps <b>in reverse order</b>: last step first. XOR steps are undone with the same key, swap steps by swapping again.</p>', ''],
+    prime: ['Prime numbers', '<p>A prime number can only be divided by 1 and itself (2, 3, 5, 7, 11, 13 …). RSA needs two <b>secret</b> primes p and q.</p>', '3  → only 1 and 3\n11 → only 1 and 11'],
+    n: ['n = p × q', '<p>Multiplying two primes is easy, but going back from n to p and q (<b>factoring</b>) is extremely hard when the primes are huge. That one-way difficulty keeps RSA safe. n is part of both keys.</p>', 'n = 3 × 11 = 33'],
+    totient: ["Euler's Totient φ(n)", '<p>φ(n) counts how many numbers below n have no common factor with n. For two primes it is simply <code>φ(n) = (p − 1)(q − 1)</code>. It is kept secret and used to find d.</p>', 'φ(33) = (3−1)(11−1) = 2 × 10 = 20'],
+    gcd: ['GCD = 1 (no common factor)', '<p>e must satisfy <code>1 &lt; e &lt; φ(n)</code> and <code>GCD(e, φ(n)) = 1</code>. Break both numbers into prime factors: if they share <b>no common factor</b>, the GCD is 1 and e is allowed.</p>', 'e = 3 = 3 × 1\nφ(n) = 20 = 2 × 2 × 5 × 1\nno common factor → GCD = 1'],
+    dkey: ['Private key d', '<p>d is the number that "undoes" e: <code>(e × d) mod φ(n) = 1</code>. We make <code>d = (1 + k·φ(n)) / e</code> and try k = 0, 1, 2 … until the answer is a <b>whole number</b> (not a decimal).</p>', 'k=0: d = 1/3   (decimal ✗)\nk=1: d = 21/3 = 7 ✓'],
+    keys: ['Public and private key', '<p><b>Public key (e, n)</b> is shared with everyone — they use it to encrypt. <b>Private key (d, n)</b> is kept secret — only the owner can decrypt. That is why RSA is <b>asymmetric</b>.</p>', 'Public  = (3, 33)\nPrivate = (7, 33)'],
+    mod: ['mod (remainder)', '<p><code>a mod n</code> is the <b>remainder</b> when a is divided by n. Do a long division: n × quotient is subtracted, what is left is the answer.</p>', '343 ÷ 33 = 10, 33×10 = 330\n343 − 330 = 13 → 343 mod 33 = 13'],
+    rsaenc: ['Encryption C = Mᵉ mod n', '<p>The sender uses the receiver’s <b>public key</b>. M is the plaintext number (smaller than n). C is the cipher-text.</p>', 'C = 7³ mod 33 = 343 mod 33 = 13'],
+    rsadec: ['Decryption M = Cᵈ mod n', '<p>The receiver uses the <b>private key</b> d. Because e and d undo each other (mod φ(n)), raising C to d gives back M.</p>', 'M = 13⁷ mod 33 = 62748517 mod 33 = 7'],
+    curve: ['Elliptic curve', '<p>ECC uses the curve <code>y² = x³ + ax + b (mod p)</code>. Over a prime p the "curve" is a set of dots: every (x, y) with whole numbers that makes both sides equal mod p.</p>', 'y² = x³ + x + 6 (mod 11)'],
+    nonsing: ['Valid curve check', '<p>The curve must not have sharp points or crossings: <code>4a³ + 27b² mod p ≠ 0</code>.</p>', '4·1³ + 27·6² = 976\n976 mod 11 = 8 ≠ 0 ✓'],
+    points: ['Finding the points', '<p>For every x from 0 to p−1 compute the right side <code>x³ + ax + b mod p</code>. If that value is a square mod p (some y² gives it), then (x, y) and (x, p−y) are points.</p>', 'x=2: 8+2+6 = 16 mod 11 = 5\n4² = 16 ≡ 5, 7² = 49 ≡ 5  → (2,4), (2,7)'],
+    base: ['Base point G', '<p>Everyone agrees on one public point G. Keys are made by "multiplying" G by a number, which really means adding G to itself again and again.</p>', ''],
+    double: ['Point doubling (P + P)', '<p>To add a point to itself use the tangent slope:<br><code>λ = (3x₁² + a) / (2y₁) mod p</code><br><code>x₃ = λ² − 2x₁ mod p</code>,  <code>y₃ = λ(x₁ − x₃) − y₁ mod p</code></p>', ''],
+    add: ['Point addition (P + Q)', '<p>For two different points use the slope of the line through them:<br><code>λ = (y₂ − y₁) / (x₂ − x₁) mod p</code><br><code>x₃ = λ² − x₁ − x₂ mod p</code>,  <code>y₃ = λ(x₁ − x₃) − y₁ mod p</code><br>If x₁ = x₂ and y₁ = −y₂ the answer is the point at infinity <b>O</b>.</p>', ''],
+    inverse: ['Division mod p (inverse)', '<p>There is no normal division mod p. "÷ b" means "× b⁻¹", where b⁻¹ is the number with <code>b × b⁻¹ mod p = 1</code>.</p>', '7⁻¹ mod 11 = 8   because 7 × 8 = 56 = 5·11 + 1'],
+    scalar: ['Scalar multiplication n × G', '<p><code>n × G = G + G + … + G</code> (n times). Easy to compute forward, but given only the result it is practically impossible to find n — the <b>elliptic-curve discrete logarithm</b> problem. That is why ECC is secure with small keys.</p>', ''],
+    ecenc: ['ECC encryption', '<p>The message is a point Pm. The sender picks a random k and sends two points: <code>C1 = k × G</code> and <code>C2 = Pm + k × PB</code> (PB = receiver’s public key).</p>', ''],
+    ecdec: ['ECC decryption', '<p>The receiver multiplies C1 by the private key: <code>nB × C1 = nB·k·G = k × PB</code>. Subtracting it from C2 leaves the message: <code>Pm = C2 − nB × C1</code>. To subtract, add the negative point <code>(x, −y mod p)</code>.</p>', '']
+  };
 
-/* ============================ RSA ============================ */
-const isPrime = n => { if (n < 2 || n % 1) return false; for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return true; };
-const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-function modPowRows(b, e, n) {   /* square-and-multiply, left to right */
-  const bits = e.toString(2).split(''), rows = []; let x = 1;
-  bits.forEach((bt, i) => { const sq = (x * x) % n; let res = sq; if (bt === '1') res = (sq * b) % n; rows.push([String(i + 1), bt, `${x}² mod ${n} = ${sq}`, bt === '1' ? `${sq}·${b} mod ${n} = ${res}` : '—', String(res)]); x = res; });
-  return { rows, val: x, bits };
-}
-function extEuclid(e, phi) {   /* table method: r1 = phi, r2 = e, t1 = 0, t2 = 1 */
-  const rows = []; let r1 = phi, r2 = e, t1 = 0, t2 = 1;
-  while (r2 > 0) { const q = Math.floor(r1 / r2), r = r1 - q * r2, t = t1 - q * t2; rows.push([q, r1, r2, r, t1, t2, t].map(String)); [r1, r2, t1, t2] = [r2, r, t2, t]; }
-  rows.push(['', String(r1), String(r2), '', String(t1), String(t2), '']);
-  return { rows, d: ((t1 % phi) + phi) % phi, g: r1 };
-}
-const card = (k, x, y, w, h, title, body, cls) => ({ k, x, y, w, h, cls, html: `<div style="line-height:1.55"><div style="font-size:11px;opacity:.75;letter-spacing:.08em;text-transform:uppercase">${title}</div><div style="font-size:16px;font-weight:700">${body}</div></div>` });
-function tableRows(k, header, rows, w, hlLast) {
-  return [{ k: k + 'h', label: '', cells: header, w, bits: false, cls: 'null' }].concat(rows.map((r, i) => ({ k: k + i, label: '', cells: r, w, bits: false, dy: 40, hl: hlLast && i === rows.length - 1 ? Object.fromEntries(r.map((_, j) => [j, 'new'])) : null })));
-}
+  /* ---------------- ECC maths ---------------- */
+  const md = (a, p) => ((a % p) + p) % p;
+  const inv = (a, p) => { a = md(a, p); for (let i = 1; i < p; i++) if ((a * i) % p === 1) return i; return null; };
+  const isPrime = n => { if (n < 2) return false; for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return true; };
+  const ps = P => (P ? `(${P[0]}, ${P[1]})` : 'O');
+  function eAdd(P, Q, c) {
+    const p = c.p;
+    if (!P) return { R: Q, kind: 'O' }; if (!Q) return { R: P, kind: 'O' };
+    if (P[0] === Q[0] && md(P[1] + Q[1], p) === 0) return { R: null, kind: 'inf' };
+    let num, den, kind;
+    if (P[0] === Q[0] && P[1] === Q[1]) { num = 3 * P[0] * P[0] + c.a; den = 2 * P[1]; kind = 'double'; }
+    else { num = Q[1] - P[1]; den = Q[0] - P[0]; kind = 'add'; }
+    const di = inv(den, p), lam = md(md(num, p) * di, p);
+    const x3 = md(lam * lam - P[0] - Q[0], p), y3 = md(lam * (P[0] - x3) - P[1], p);
+    return { R: [x3, y3], kind, num, den, di, lam, P, Q };
+  }
+  function eMul(k, G, c) { const out = [[1, G, null]]; let R = G; for (let i = 2; i <= k; i++) { const s = eAdd(R, G, c); R = s.R; out.push([i, R, s]); } return { R, rows: out }; }
+  function curvePts(c) { const pts = []; for (let x = 0; x < c.p; x++) { const r = md(x * x * x + c.a * x + c.b, c.p); for (let y = 0; y < c.p; y++) if (md(y * y, c.p) === r) pts.push([x, y]); } return pts; }
+  function graph(c, marks, path) {   /* marks: [{P, col, lab}] ; path: list of points to connect */
+    const S = 300, m = 26, u = (S - m - 10) / (c.p - 1);
+    const X0 = x => m + x * u, Y0 = y => S - m - y * u;
+    let h = `<svg class="cx-svg" width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect x="0" y="0" width="${S}" height="${S}" rx="16" fill="rgba(255,255,255,.03)"/>`;
+    for (let i = 0; i < c.p; i += Math.max(1, Math.round(c.p / 11))) {
+      h += `<text x="${X0(i)}" y="${S - 8}" fill="#64748b" font-size="9" text-anchor="middle">${i}</text><text x="10" y="${Y0(i) + 3}" fill="#64748b" font-size="9" text-anchor="middle">${i}</text>`;
+    }
+    curvePts(c).forEach(P => { h += `<circle class="pt" cx="${X0(P[0])}" cy="${Y0(P[1])}" r="4"/>`; });
+    if (path && path.length > 1) {
+      let d = ''; path.forEach((P, i) => { if (P) d += (d ? ' L' : 'M') + X0(P[0]) + ' ' + Y0(P[1]); });
+      h += `<path class="draw" d="${d}" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="600" style="--d:2" opacity=".8"/>`;
+    }
+    (marks || []).forEach((k, i) => {
+      if (!k.P) return;
+      h += `<g class="pop" style="--d:${k.d != null ? k.d : 3 + i}"><circle cx="${X0(k.P[0])}" cy="${Y0(k.P[1])}" r="8" fill="${k.col}" stroke="#fff" stroke-width="2"/>` +
+        `<text class="lab" x="${k.P[0] > c.p * .7 ? X0(k.P[0]) - 11 : X0(k.P[0]) + 11}" text-anchor="${k.P[0] > c.p * .7 ? 'end' : 'start'}" y="${k.P[1] > c.p * .85 ? Y0(k.P[1]) + 20 : Y0(k.P[1]) - 9}" fill="${k.col}">${k.lab}</text></g>`;
+    });
+    return h + '</svg>';
+  }
+  function addLines(s, c, nameP, nameQ, d0) {   /* full working of one point addition / doubling */
+    const p = c.p, [x1, y1] = s.P, [x2, y2] = s.Q, [x3, y3] = s.R;
+    const L = [];
+    if (s.kind === 'double') {
+      L.push({ t: `λ = (3x₁² + a) / (2y₁) mod ${p}`, c: 'm' });
+      L.push(`λ = (3·${x1}² + ${c.a}) / (2·${y1}) = ${s.num} / ${s.den} mod ${p}`);
+    } else {
+      L.push({ t: `λ = (y₂ − y₁) / (x₂ − x₁) mod ${p}`, c: 'm' });
+      L.push(`λ = (${y2} − ${y1}) / (${x2} − ${x1}) = ${s.num} / ${s.den} mod ${p}`);
+    }
+    L.push(`${md(s.den, p)}⁻¹ mod ${p} = <span class="k">${s.di}</span>   (${md(s.den, p)} × ${s.di} mod ${p} = 1)`);
+    L.push(`λ = ${md(s.num, p)} × ${s.di} mod ${p} = <span class="cy">${s.lam}</span>`);
+    L.push(`x₃ = λ² − x₁ − x₂ = ${s.lam}² − ${x1} − ${x2} mod ${p} = <span class="g">${x3}</span>`);
+    L.push(`y₃ = λ(x₁ − x₃) − y₁ = ${s.lam}(${x1} − ${x3}) − ${y1} mod ${p} = <span class="g">${y3}</span>`);
+    L.push(`<span class="cx-box">${nameP} + ${nameQ} = (${x3}, ${y3})</span>`);
+    return lines(L, d0 || 0);
+  }
 
-function rsaKeys(m) { const n = m.p * m.q, phi = (m.p - 1) * (m.q - 1), ee = extEuclid(m.e, phi); return { n, phi, d: ee.d, ee }; }
-cryptoDef('rsa', {
-  name: 'RSA', icon: '🗝', textLabel: 'p, q, e, message M', textHint: 'e.g.  17, 11, 7, 88',
-  tag: 'ASYMMETRIC (public-key) cipher: anyone can encrypt with the PUBLIC key (e, n), only the owner of the PRIVATE key (d, n) can decrypt. Its security rests on how hard it is to factor n = p × q.',
-  use: 'Used in: HTTPS certificates, digital signatures, secure e-mail, SSH',
-  hello: 'Press "🔑 Generate keys" to find n, φ(n) and d step by step, then Encrypt and Decrypt the message M.',
-  badges: () => [['Type', 'Asymmetric'], ['Public key', '(e, n)'], ['Private key', '(d, n)'], ['Based on', 'Factoring']],
-  cx: () => [['Key generation', 'n = p·q', 'φ(n) = (p−1)(q−1)'], ['Choose e', 'gcd(e, φ) = 1', '1 < e < φ(n)'], ['Find d', 'd = e⁻¹ mod φ', 'extended Euclid'], ['Encrypt', 'C = Mᵉ mod n', 'public key'], ['Decrypt', 'M = Cᵈ mod n', 'private key'], ['Speed', 'O(log e)', 'square-and-multiply']],
-  init: () => ({ p: 17, q: 11, e: 7, M: 88, C: null }),
-  idle: m => ({ cards: [card('p', 40, 20, 150, 66, 'prime p', m.p), card('q', 210, 20, 150, 66, 'prime q', m.q), card('e', 380, 20, 150, 66, 'public exponent e', m.e), card('M', 550, 20, 170, 66, 'message M', m.M)], fm: 'Press 🔑 Generate keys.' }),
-  ops: [
-    {
-      id: 'keys', label: '🔑 Generate keys', cls: 'go',
-      code: ['def rsa_keys(p, q, e):', '@n|    n = p * q', '@phi|    phi = (p - 1) * (q - 1)', '@e|    assert gcd(e, phi) == 1        # e must be co-prime with phi', '@d|    d = inverse(e, phi)              # e*d ≡ 1 (mod phi), extended Euclid', '@keys|    return (e, n), (d, n)            # public, private'],
-      run(m, a, emit) {
-        const k = rsaKeys(m);
-        emit(`Step 1: n = p × q = ${m.p} × ${m.q} = ${k.n}. n is public; p and q stay secret.`, { cards: [card('p', 40, 20, 150, 66, 'prime p', m.p), card('q', 210, 20, 150, 66, 'prime q', m.q), card('n', 400, 20, 200, 66, 'n = p × q', k.n, 'formula')], fm: `n = ${m.p} × ${m.q} = ${k.n}` }, 'n');
-        emit(`Step 2: φ(n) = (p − 1)(q − 1) = ${m.p - 1} × ${m.q - 1} = ${k.phi}.`, { cards: [card('n', 40, 20, 200, 66, 'n', k.n), card('phi', 260, 20, 240, 66, 'φ(n) = (p−1)(q−1)', k.phi, 'formula')], fm: `φ(n) = ${m.p - 1} × ${m.q - 1} = ${k.phi}   (how many numbers below n are co-prime with n)` }, 'phi');
-        emit(`Step 3: e = ${m.e} is valid because gcd(${m.e}, ${k.phi}) = ${gcd(m.e, k.phi)} and 1 < e < φ(n).`, { cards: [card('phi', 40, 20, 200, 66, 'φ(n)', k.phi), card('e', 260, 20, 240, 66, 'gcd(e, φ(n))', `gcd(${m.e}, ${k.phi}) = 1 ✓`, 'formula')], fm: 'e must share no factor with φ(n), otherwise d would not exist' }, 'e');
-        const hdr = ['q', 'r1', 'r2', 'r', 't1', 't2', 't'];
-        for (let i = 1; i <= k.ee.rows.length; i++) {
-          const last = i === k.ee.rows.length;
-          emit(last ? `The remainder r2 reached 0 (r1 = 1). d = t1 = ${k.ee.rows[i - 1][4]}${+k.ee.rows[i - 1][4] < 0 ? ` → add φ: d = ${k.d}` : ''}.` : `Extended Euclid row ${i}: q = r1 div r2,  r = r1 − q·r2,  t = t1 − q·t2.`,
-            { rows: tableRows('ee', hdr, k.ee.rows.slice(0, i), 64, last), fm: `Start: r1 = φ(n) = ${k.phi},  r2 = e = ${m.e},  t1 = 0,  t2 = 1.   Then shift: r1←r2, r2←r, t1←t2, t2←t` }, 'd');
+  /* ---------------- the four ciphers ---------------- */
+  const LIB = {
+    des: {
+      name: 'DES', icon: '🔒', tag: 'Symmetric cipher on one character (8 bits) with a 4-bit key. The block is split into a Left and a Right half; each round mixes the right half with the key and folds it into the left half.',
+      chips: ['ascii', 'div2', 'split', 'xor', 'swapmid', 'feistel', 'bin2dec'],
+      fields: [{ k: 'ch', l: 'Plaintext (1 letter or 8 bits)', v: 'Y' }, { k: 'key', l: 'Key (4 bits)', v: '1000' }, { k: 'r', l: 'Rounds (1 or 2)', v: '1' }],
+      ops: [['enc', '🔒 Encrypt', 'e'], ['dec', '🔓 Decrypt', 'd']],
+      parse(v) {
+        const ch = v.ch.trim(), key = v.key.trim(), r = +v.r;
+        let bits;
+        if (/^[01]{8}$/.test(ch)) bits = ch; else if (ch.length === 1 && ch.charCodeAt(0) < 256) bits = B8(ch.charCodeAt(0)); else return 'Type one letter (e.g. Y) or 8 bits.';
+        if (!/^[01]{4}$/.test(key)) return 'The key must be 4 bits, e.g. 1000.';
+        if (r !== 1 && r !== 2) return 'Rounds must be 1 or 2.';
+        return { bits, key, r, ch: /^[01]{8}$/.test(ch) ? null : ch };
+      },
+      build(o, op) {
+        const f = R => { const t = X(R, o.key); return { t, s: t[0] + t[2] + t[1] + t[3] }; };
+        const S = [];
+        const head = o.ch ? o.ch : o.bits;
+        // ---- encryption (also computes the ciphertext used by decryption)
+        let L = o.bits.slice(0, 4), R = o.bits.slice(4);
+        const enc = [];
+        for (let r = 1; r <= o.r; r++) {
+          const F = f(R), nr = X(F.s, L);
+          enc.push({ r, L, R, F, nr }); L = R; R = nr;
         }
-        emit(`Check: e × d mod φ(n) = ${m.e} × ${k.d} mod ${k.phi} = ${(m.e * k.d) % k.phi} ✓`, {
-          cards: [card('pub', 40, 20, 260, 76, '🔓 Public key (share it)', `(e, n) = (${m.e}, ${k.n})`, 'formula'), card('prv', 330, 20, 260, 76, '🔒 Private key (keep secret)', `(d, n) = (${k.d}, ${k.n})`)],
-          fm: `e·d ≡ 1 (mod φ(n)):   ${m.e} × ${k.d} = ${m.e * k.d} = ${Math.floor(m.e * k.d / k.phi)}·${k.phi} + 1`
-        }, 'keys');
+        const C = L + R;
+        const charRows = () => {
+          if (!o.ch) return;
+          const code = o.ch.charCodeAt(0), ld = ladder(code);
+          S.push({ ph: 'Encryption', t: `Letter to number: ${esc2(o.ch)} = ${code}`, c: 'ascii', say: `<b>${esc2(o.ch)}</b> has ASCII code <b>${code}</b>. We turn this number into 8 bits.`,
+            h: `<div class="cx-flex">${card('letter', esc2(o.ch), 'key', 0)}${arrow(2)}${card('ASCII code', code, '', 3)}</div>` });
+          S.push({ ph: 'Encryption', t: 'Convert to binary (divide by 2)', c: 'div2', say: `Divide ${code} by 2 again and again and keep the <span class="k">remainders</span>. Read them from <b>bottom to top</b> → <b>${o.bits}</b>.`,
+            h: `<div class="cx-flex"><div>${ld.html}</div>${arrow(ld.n + 1, '⇢')}<div>${tiles(o.bits, { label: esc2(o.ch) + ' =', group: 4, d0: ld.n * 2.5 + 3 })}</div></div>` });
+        };
+        if (op === 'enc') {
+          charRows();
+          S.push({ ph: 'Encryption', t: 'Split into Left and Right', c: 'split', say: `L = <b>${o.bits.slice(0, 4)}</b> and R = <b>${o.bits.slice(4)}</b>. Key = <span class="k">${o.key}</span>.`,
+            h: tiles(o.bits, { label: (o.ch ? esc2(o.ch) : 'Plaintext') + ' =', group: 4 }) + `<div class="cx-flex" style="margin-top:14px">${tiles(o.bits.slice(0, 4), { label: 'Left (L)', d0: 8 })}${tiles(o.bits.slice(4), { label: 'Right (R)', d0: 10 })}</div>` + tiles(o.key, { label: 'Key', t: 'key', cls: 'drop', d0: 14 }) });
+          enc.forEach(e => {
+            const ph = o.r > 1 ? `Encryption · Round ${e.r}` : 'Encryption';
+            S.push({ ph, t: 'Take right', c: 'split', say: `Take the right half <b>${e.R}</b>. (The left half <b>${e.L}</b> waits.)`, h: tiles(e.L, { label: 'Left' }) + tiles(e.R, { label: 'Right → take', hl: [0, 1, 2, 3], d0: 3 }) });
+            S.push({ ph, t: 'XOR with key', c: 'xor', say: `Right ⊕ key: <b>${e.R}</b> ⊕ <span class="k">${o.key}</span> = <span class="g">${e.F.t}</span>. The key is now mixed in.`, h: xorRows(e.R, o.key, 'right', 'key', 'result') });
+            S.push({ ph, t: 'Swap middle bits', c: 'swapmid', say: `The 2nd and 3rd bits trade places: <b>${e.F.t}</b> → <span class="g">${e.F.s}</span>.`,
+              h: tiles(e.F.t, { label: 'before', move: { 1: 35, 2: -35 }, hl: [1, 2] }) + tiles(e.F.s, { label: 'after', t: 'res', d0: 18 }) });
+            S.push({ ph, t: 'XOR with left', c: 'xor', say: `Now ⊕ with the left half: <b>${e.F.s}</b> ⊕ <b>${e.L}</b> = <span class="g">${e.nr}</span>.`, h: xorRows(e.F.s, e.L, 'swapped', 'left', 'result') });
+            S.push({ ph, t: `New left = old right, New right = ${e.nr}`, c: 'feistel', say: `New left = old right = <b>${e.R}</b>.  New right = <span class="g">${e.nr}</span>.`,
+              h: `<div class="cx-flex">${tiles(e.L, { label: 'old left' })}${tiles(e.R, { label: 'old right' })}</div>${arrow(8, '⤵')}<div class="cx-flex">${tiles(e.R, { label: 'new left', d0: 10, t: 'res' })}${tiles(e.nr, { label: 'new right', d0: 14, t: 'res' })}</div>` });
+          });
+          S.push({ ph: 'Result', t: 'Ciphertext', c: 'key', say: `Ciphertext = <b>${C.slice(0, 4)} ${C.slice(4)}</b> (= ${parseInt(C, 2)}). Press <b>🔓 Decrypt</b> to get <b>${esc2(head)}</b> back.`,
+            h: tiles(o.bits, { label: 'plaintext' }) + arrow(8, '🔒') + tiles(C, { label: 'ciphertext', t: 'res', group: 4, d0: 10 }) });
+        } else {
+          let nl = C.slice(0, 4), nr = C.slice(4);
+          S.push({ ph: 'DES (Decryption)', t: `Ciphertext: L = ${nl}, R = ${nr}`, c: 'split', say: `Start from the ciphertext <b>${C}</b>: L = <b>${nl}</b>, R = <b>${nr}</b>. Same key <span class="k">${o.key}</span>.`,
+            h: tiles(C, { label: 'ciphertext', group: 4 }) + `<div class="cx-flex" style="margin-top:12px">${tiles(nl, { label: 'L', d0: 8 })}${tiles(nr, { label: 'R', d0: 10 })}</div>` });
+          for (let i = enc.length - 1; i >= 0; i--) {
+            const e = enc[i], ph = o.r > 1 ? `Decryption · Round ${e.r}` : 'DES (Decryption)';
+            const oldR = nl, F = f(oldR), oldL = X(F.s, nr);
+            S.push({ ph, t: 'Recover right: old right = new left', c: 'feistel', say: `Old right = new left = <span class="g">${oldR}</span>.`, h: tiles(nl, { label: 'new left' }) + arrow(4, '⤵') + tiles(oldR, { label: 'old right', t: 'res', d0: 6 }) });
+            S.push({ ph, t: 'Recover left: old right XOR with key', c: 'xor', say: `${oldR} ⊕ <span class="k">${o.key}</span> = <span class="g">${F.t}</span>.`, h: xorRows(oldR, o.key, 'old right', 'key', 'result') });
+            S.push({ ph, t: 'Swap middle bits', c: 'swapmid', say: `${F.t} → <span class="g">${F.s}</span>.`, h: tiles(F.t, { label: 'before', move: { 1: 35, 2: -35 }, hl: [1, 2] }) + tiles(F.s, { label: 'after', t: 'res', d0: 18 }) });
+            S.push({ ph, t: 'XOR with new right → old left', c: 'xor', say: `${F.s} ⊕ ${nr} = <span class="g">${oldL}</span> → this is the <b>old left</b>.`, h: xorRows(F.s, nr, 'swapped', 'new right', 'old left') });
+            nl = oldL; nr = oldR;
+          }
+          const P = nl + nr, code = parseInt(P, 2), chr = String.fromCharCode(code);
+          S.push({ ph: 'DES (Decryption)', t: 'Join old left + old right', c: 'split', say: `Old left ‖ old right = <b>${P}</b>.`, h: `<div class="cx-flex">${tiles(nl, { label: 'old left', t: 'res' })}${tiles(nr, { label: 'old right', t: 'res', d0: 4 })}</div>` + tiles(P, { label: '=', group: 4, d0: 9 }) });
+          const terms = P.split('').map((b, i) => `${b}×2<sup>${7 - i}</sup>`).join(' + ');
+          S.push({ ph: 'DES (Decryption)', t: `Binary to decimal = ${code} = ${esc2(chr)}`, c: 'bin2dec', say: `${sumOf(P)} → <b>${esc2(chr)}</b>. Recovered ✅`,
+            h: lines([terms, sumOf(P).replace(/ \+ /g, ' + '), `<span class="cx-box">${code} = ${esc2(chr)}</span>`]) });
+        }
+        return S;
       }
     },
-    {
-      id: 'enc', label: '▶ Encrypt', cls: 'add',
-      code: ['def encrypt(M, e, n):', '@mp|    return pow(M, e, n)             # C = M^e mod n', '', '# square-and-multiply: for each bit of e', '#   x = x*x % n;  if bit == 1:  x = x*M % n'],
-      run(m, a, emit) {
-        const k = rsaKeys(m), r = modPowRows(m.M, m.e, k.n);
-        emit(`Encrypt with the PUBLIC key: C = M^e mod n = ${m.M}^${m.e} mod ${k.n}. e in binary = ${r.bits.join('')}.`, { cards: [card('M', 40, 20, 160, 66, 'message M', m.M), card('pub', 230, 20, 240, 66, '🔓 public key (e, n)', `(${m.e}, ${k.n})`, 'formula')], fm: `C = ${m.M}<sup>${m.e}</sup> mod ${k.n}` }, 'mp');
-        for (let i = 1; i <= r.rows.length; i++) emit(`Bit ${i} of e is ${r.rows[i - 1][1]}: square${r.rows[i - 1][1] === '1' ? ', then multiply by M' : ''}.`, { rows: tableRows('mp', ['#', 'bit', 'square', 'multiply', 'x'], r.rows.slice(0, i), 160, i === r.rows.length), fm: 'x = x² mod n;   if the bit is 1:  x = x · M mod n' }, 'mp');
-        m.C = r.val;
-        emit(`Ciphertext C = ${r.val} ✅`, { cards: [card('M', 40, 20, 160, 66, 'message M', m.M), card('C', 260, 20, 200, 66, 'ciphertext C', r.val, 'formula')], fm: `C = ${m.M}<sup>${m.e}</sup> mod ${k.n} = ${r.val}` }, null);
-      }
-    },
-    {
-      id: 'dec', label: '◀ Decrypt', cls: 'rem',
-      code: ['def decrypt(C, d, n):', '@mp|    return pow(C, d, n)             # M = C^d mod n'],
-      run(m, a, emit) {
-        const k = rsaKeys(m), C = m.C != null ? m.C : modPowRows(m.M, m.e, k.n).val, r = modPowRows(C, k.d, k.n);
-        emit(`Decrypt with the PRIVATE key: M = C^d mod n = ${C}^${k.d} mod ${k.n}. d in binary = ${r.bits.join('')}.`, { cards: [card('C', 40, 20, 160, 66, 'ciphertext C', C), card('prv', 230, 20, 240, 66, '🔒 private key (d, n)', `(${k.d}, ${k.n})`, 'formula')], fm: `M = ${C}<sup>${k.d}</sup> mod ${k.n}` }, 'mp');
-        for (let i = 1; i <= r.rows.length; i++) emit(`Bit ${i} of d is ${r.rows[i - 1][1]}.`, { rows: tableRows('mp', ['#', 'bit', 'square', 'multiply', 'x'], r.rows.slice(0, i).map(x => [x[0], x[1], x[2], x[3].replace('·' + m.M, '·' + C), x[4]]), 160, i === r.rows.length), fm: 'x = x² mod n;   if the bit is 1:  x = x · C mod n' }, 'mp');
-        emit(`Decrypted M = ${r.val} ${r.val === m.M ? '= the original message ✅' : ''}`, { cards: [card('C', 40, 20, 160, 66, 'ciphertext C', C), card('M', 260, 20, 200, 66, 'message M', r.val, 'formula')], fm: `M = ${C}<sup>${k.d}</sup> mod ${k.n} = ${r.val}` }, null);
-      }
-    },
-    cryptoMine('', t => {
-      const v = t.split(/[\s,;]+/).filter(Boolean).map(Number);
-      if (v.length !== 4 || v.some(x => !Number.isInteger(x) || x < 1)) return { error: 'Type four whole numbers: p, q, e, M  (e.g. 17, 11, 7, 88)' };
-      const [p, q, e, M] = v;
-      if (!isPrime(p) || !isPrime(q) || p === q) return { error: 'p and q must be two different prime numbers.' };
-      if (p * q > 40000) return { error: 'Keep p × q under 40 000 so the numbers fit on screen.' };
-      const phi = (p - 1) * (q - 1);
-      if (e <= 1 || e >= phi || gcd(e, phi) !== 1) return { error: `e must be between 1 and φ(n) = ${phi} and gcd(e, ${phi}) must be 1.` };
-      if (M >= p * q) return { error: `The message M must be smaller than n = ${p * q}.` };
-      return { p, q, e, M, C: null };
-    }),
-    { id: 'ex', label: '↺ Example', cls: 'misc', instant: true, run(m, a, emit) { Object.assign(m, S.rsa.init()); emit('Textbook example: p = 17, q = 11, e = 7, M = 88 → n = 187, d = 23, C = 11.', {}, null); } }
-  ]
-});
 
-/* ============================ DIFFIE-HELLMAN ============================ */
-cryptoDef('dh', {
-  name: 'Diffie-Hellman', icon: '🤝', textLabel: 'q (prime), α, Alice XA, Bob XB', textHint: 'e.g.  353, 3, 97, 233',
-  tag: 'ASYMMETRIC key EXCHANGE: Alice and Bob create the SAME secret key over a public channel without ever sending it. An attacker sees q, α, YA and YB but cannot find the key.',
-  use: 'Used in: HTTPS (TLS), VPNs, Signal / WhatsApp, SSH',
-  hello: 'Press "▶ Exchange keys" and watch the public values travel between Alice and Bob.',
-  badges: () => [['Type', 'Key exchange'], ['Public', 'q, α, YA, YB'], ['Secret', 'XA, XB, K'], ['Based on', 'Discrete log']],
-  cx: () => [['Public values', 'q, α', 'α is a primitive root of q'], ['Alice', 'YA = α^XA mod q', 'XA secret'], ['Bob', 'YB = α^XB mod q', 'XB secret'], ['Shared key', 'K = YB^XA = YA^XB', 'both get α^(XA·XB) mod q'], ['Weakness', 'Man-in-the-middle', 'needs authentication']],
-  init: () => ({ q: 353, a: 3, xa: 97, xb: 233 }),
-  idle: m => ({ cards: [card('pub', 260, 14, 260, 66, 'public (everyone sees)', `q = ${m.q},  α = ${m.a}`, 'formula'), card('al', 20, 110, 220, 70, '👩 Alice — secret', `XA = ${m.xa}`), card('bo', 540, 110, 220, 70, '👨 Bob — secret', `XB = ${m.xb}`)], fm: 'Press ▶ Exchange keys.' }),
-  ops: [
-    {
-      id: 'run', label: '▶ Exchange keys', cls: 'go',
-      code: ['# public: prime q and primitive root alpha', '@pub|q, alpha = 353, 3', '@ya|YA = pow(alpha, XA, q)        # Alice: XA secret', '@yb|YB = pow(alpha, XB, q)        # Bob:   XB secret', '@send|# Alice sends YA, Bob sends YB (public channel)', '@ka|K_alice = pow(YB, XA, q)', '@kb|K_bob   = pow(YA, XB, q)', '@eq|assert K_alice == K_bob          # same secret key!'],
-      run(m, a, emit) {
-        const ya = modPowRows(m.a, m.xa, m.q).val, yb = modPowRows(m.a, m.xb, m.q).val, ka = modPowRows(yb, m.xa, m.q).val, kb = modPowRows(ya, m.xb, m.q).val;
-        const pub = card('pub', 260, 14, 260, 66, 'public (everyone sees)', `q = ${m.q},  α = ${m.a}`, 'formula');
-        const al = (body, h) => card('al', 20, 110, 230, h || 70, '👩 Alice', body), bo = (body, h) => card('bo', 530, 110, 230, h || 70, '👨 Bob', body);
-        emit(`Alice and Bob agree in public on a prime q = ${m.q} and a primitive root α = ${m.a}.`, { cards: [pub, al('XA = ?'), bo('XB = ?')], fm: 'Nothing secret yet — anyone can know q and α' }, 'pub');
-        emit(`Each picks a SECRET number: Alice XA = ${m.xa}, Bob XB = ${m.xb}. These are never sent.`, { cards: [pub, al(`XA = ${m.xa} 🔒`), bo(`XB = ${m.xb} 🔒`)], fm: '1 < XA, XB < q − 1' }, 'pub');
-        emit(`Alice computes YA = α^XA mod q = ${m.a}^${m.xa} mod ${m.q} = ${ya}.`, { cards: [pub, al(`XA = ${m.xa} 🔒<br>YA = ${ya}`, 96), bo(`XB = ${m.xb} 🔒`), card('ya', 20, 230, 230, 56, 'YA (public value)', ya, 'formula')], fm: `YA = ${m.a}<sup>${m.xa}</sup> mod ${m.q} = ${ya}` }, 'ya');
-        emit(`Bob computes YB = α^XB mod q = ${m.a}^${m.xb} mod ${m.q} = ${yb}.`, { cards: [pub, al(`XA = ${m.xa} 🔒<br>YA = ${ya}`, 96), bo(`XB = ${m.xb} 🔒<br>YB = ${yb}`, 96), card('ya', 20, 230, 230, 56, 'YA (public value)', ya, 'formula'), card('yb', 530, 230, 230, 56, 'YB (public value)', yb, 'formula')], fm: `YB = ${m.a}<sup>${m.xb}</sup> mod ${m.q} = ${yb}` }, 'yb');
-        emit('They exchange YA and YB over the PUBLIC channel. An eavesdropper sees them, but cannot work out XA or XB.', { cards: [pub, al(`XA = ${m.xa} 🔒<br>YA = ${ya}`, 96), bo(`XB = ${m.xb} 🔒<br>YB = ${yb}`, 96), card('ya', 530, 310, 230, 56, 'YA → received by Bob', ya, 'formula'), card('yb', 20, 310, 230, 56, 'YB → received by Alice', yb, 'formula'), card('eve', 290, 230, 200, 70, '🕵 Eavesdropper sees', `YA=${ya}, YB=${yb}`)], fm: 'Finding XA from YA is the DISCRETE LOGARITHM problem — very hard for big q' }, 'send');
-        emit(`Alice: K = YB^XA mod q = ${yb}^${m.xa} mod ${m.q} = ${ka}.`, { cards: [pub, al(`XA = ${m.xa} 🔒<br>K = ${ka}`, 96), bo(`XB = ${m.xb} 🔒`, 96), card('yb', 20, 230, 230, 56, 'YB (from Bob)', yb, 'formula'), card('ka', 20, 300, 230, 56, '🔑 Alice’s key', ka)], fm: `K = ${yb}<sup>${m.xa}</sup> mod ${m.q} = ${ka}` }, 'ka');
-        emit(`Bob: K = YA^XB mod q = ${ya}^${m.xb} mod ${m.q} = ${kb}.`, { cards: [pub, al(`XA = ${m.xa} 🔒<br>K = ${ka}`, 96), bo(`XB = ${m.xb} 🔒<br>K = ${kb}`, 96), card('ya', 530, 230, 230, 56, 'YA (from Alice)', ya, 'formula'), card('ka', 20, 300, 230, 56, '🔑 Alice’s key', ka), card('kb', 530, 300, 230, 56, '🔑 Bob’s key', kb)], fm: `K = ${ya}<sup>${m.xb}</sup> mod ${m.q} = ${kb}` }, 'kb');
-        emit(ka === kb ? `Both got the SAME secret key K = ${ka} ✅ without ever sending it.` : 'The keys differ — check that α is a primitive root of q.', { cards: [pub, card('ka', 20, 130, 230, 70, '👩 Alice’s key', ka), card('kb', 530, 130, 230, 70, '👨 Bob’s key', kb), card('eq', 280, 130, 220, 70, 'why they match', 'α^(XA·XB) mod q', 'formula')], fm: `(α<sup>XB</sup>)<sup>XA</sup> = (α<sup>XA</sup>)<sup>XB</sup> = α<sup>XA·XB</sup>  (mod q)` }, 'eq');
+    aes: {
+      name: 'AES', icon: '🧱', tag: 'Symmetric cipher on two characters (16 bits). The bits are broken into 4 nibbles in a 2×2 matrix, then mixed for 2 rounds with three round keys.',
+      chips: ['ascii', 'place', 'nibble', 'matrix', 'roundkey', 'swaplast', 'swapbottom', 'mixcol', 'finalround', 'undo'],
+      fields: [{ k: 'tx', l: 'Plaintext (2 letters or 16 bits)', v: 'HI', w: 1 }, { k: 'k0', l: 'Round key 0', v: '1010011010100110', w: 1 }, { k: 'k1', l: 'Round key 1', v: '0110101001101010', w: 1 }, { k: 'k2', l: 'Round key 2', v: '1010011010100110', w: 1 }],
+      ops: [['enc', '🔒 Encrypt', 'e'], ['dec', '🔓 Decrypt', 'd']],
+      parse(v) {
+        const t = v.tx.trim(); let bits, txt = null;
+        if (/^[01]{16}$/.test(t.replace(/\s/g, ''))) bits = t.replace(/\s/g, '');
+        else if (t.length === 2 && t.charCodeAt(0) < 256 && t.charCodeAt(1) < 256) { bits = B8(t.charCodeAt(0)) + B8(t.charCodeAt(1)); txt = t; }
+        else return 'Type two letters (e.g. HI) or 16 bits.';
+        const K = [v.k0, v.k1, v.k2].map(x => x.replace(/\s/g, ''));
+        if (K.some(k => !/^[01]{16}$/.test(k))) return 'Each round key must be 16 bits.';
+        return { bits, txt, K };
+      },
+      build(o, op) {
+        const nib = b => [b.slice(0, 4), b.slice(4, 8), b.slice(8, 12), b.slice(12)];
+        const flat = N => N.join('');
+        const sw = n => n[0] + n[1] + n[3] + n[2];
+        const S = [], W = 102;
+        const ark = (N, k, name, ph, und) => {
+          const r = nib(X(flat(N), k));
+          S.push({ ph, t: (und === true ? 'Undo ' : '') + 'Add Round key ' + name, c: 'roundkey',
+            say: und ? `XOR with <span class="k">round key ${name}</span> again — the key is <b>removed</b>.` : `XOR the state with <span class="k">round key ${name}</span>. The key is now <b>added</b>.`,
+            h: xorRows(flat(N), k, 'state (N0 N1 N2 N3)', 'round key ' + name, 'result') + `<div style="margin:10px 0 0 182px">${matrix(r, { d0: 26, cls: { 0: 'new', 1: 'new', 2: 'new', 3: 'new' } })}</div>` });
+          return r;
+        };
+        const swapBits = (N, ph, t) => {
+          const r = N.map(sw);
+          S.push({ ph, t, c: 'swaplast', say: 'In every nibble the <b>last two bits</b> trade places.',
+            h: `<div class="cx-flex"><div class="cx-col">${N.map((n, i) => tiles(n, { label: 'N' + i, move: { 2: 35, 3: -35 }, hl: [2, 3], d0: i })).join('')}</div>${arrow(10)}${matrix(r, { d0: 14, cls: { 0: 'new', 1: 'new', 2: 'new', 3: 'new' } })}</div>` });
+          return r;
+        };
+        const swapBottom = (N, ph, t) => {
+          const r = [N[0], N[3], N[2], N[1]];
+          S.push({ ph, t, c: 'swapbottom', say: `The bottom row (<b>${N[1]}</b> and <b>${N[3]}</b>) changes places. The top row stays.`,
+            h: `<div class="cx-flex">${matrix(N, { mv: { 1: [W, 0], 3: [-W, 0] }, cls: { 1: 'mv', 3: 'mv' } })}${arrow(14)}${matrix(r, { d0: 18, cls: { 1: 'new', 3: 'new' } })}</div>` });
+          return r;
+        };
+        const mix = (N, ph, t, und) => {
+          const r = [X(N[0], N[1]), N[1], X(N[2], N[3]), N[3]];
+          S.push({ ph, t, c: 'mixcol', say: `In each column: <b>top = top ⊕ bottom</b>, bottom stays. ${und ? 'Doing it again gives the old top back.' : ''}`,
+            h: `<div class="cx-flex">${matrix(N, { cls: { 0: 'hl', 2: 'hl' } })}<div class="cx-col">` +
+              tiles(N[0], { label: 'col 1: top', d0: 6 }) + tiles(N[1], { label: '⊕ bottom', t: 'key', d0: 9 }) + tiles(r[0], { label: '= new top', t: 'res', d0: 13 }) +
+              tiles(N[2], { label: 'col 2: top', d0: 18 }) + tiles(N[3], { label: '⊕ bottom', t: 'key', d0: 21 }) + tiles(r[2], { label: '= new top', t: 'res', d0: 25 }) +
+              `</div>${matrix(r, { d0: 30, cls: { 0: 'new', 2: 'new' } })}</div>` });
+          return r;
+        };
+        // encryption values (always needed: decryption starts from the ciphertext)
+        let N = nib(o.bits);
+        const e0 = nib(X(flat(N), o.K[0]));
+        const e1 = (() => { let s = e0.map(sw); s = [s[0], s[3], s[2], s[1]]; s = [X(s[0], s[1]), s[1], X(s[2], s[3]), s[3]]; return nib(X(flat(s), o.K[1])); })();
+        const C = (() => { let s = e1.map(sw); s = [s[0], s[3], s[2], s[1]]; return X(flat(s), o.K[2]); })();
+        const name = o.txt ? esc2(o.txt) : 'Plaintext';
+        if (op === 'enc') {
+          if (o.txt) {
+            S.push({ ph: 'Encryption', t: `${name} → ASCII → binary`, c: 'place', say: `${[...o.txt].map(c => `<b>${esc2(c)}</b> = ${c.charCodeAt(0)} = ${sumOf(B8(c.charCodeAt(0)))}`).join(';  ')}.`,
+              h: placeTable([...o.txt]) + tiles(o.bits, { label: name + ' →', group: 8, d0: 10 }) });
+          }
+          S.push({ ph: 'Encryption', t: 'Break into nibbles', c: 'nibble', say: `16 bits → 4 nibbles of 4 bits: N0 = ${N[0]}, N1 = ${N[1]}, N2 = ${N[2]}, N3 = ${N[3]}.`,
+            h: tiles(o.bits, { label: name, group: 4 }) + `<div class="cx-flex" style="margin-top:10px">${N.map((n, i) => `<div>${tiles(n, { label: 'N' + i + ' =', d0: 18 + i * 4 })}</div>`).join('')}</div>` });
+          S.push({ ph: 'Encryption', t: 'Arrange in 2×2 Matrix', c: 'matrix', say: 'Column by column: N0, N1 in the first column; N2, N3 in the second.',
+            h: `<div class="cx-flex">${matrix(['N0', 'N1', 'N2', 'N3'], { names: ['', '', '', ''], title: 'layout' })}${arrow(5)}${matrix(N, { d0: 7, title: 'state' })}</div>` });
+          N = ark(N, o.K[0], '0', 'Encryption');
+          N = swapBits(N, 'Round 1', 'Step 1: Swap last two bits');
+          N = swapBottom(N, 'Round 1', 'Step 2: Swap bottom nibbles');
+          N = mix(N, 'Round 1', 'Step 3: Mix columns');
+          N = ark(N, o.K[1], '1', 'Round 1');
+          N = swapBits(N, 'Round 2 (final round)', 'Step 1: Swap last two bits');
+          N = swapBottom(N, 'Round 2 (final round)', 'Step 2: Swap bottom nibbles');
+          S.push({ ph: 'Round 2 (final round)', t: 'Mix columns (no step)', c: 'finalround', say: 'The <b>final round has no Mix columns</b>. Go straight to the last round key.', h: `<div class="cx-flex">${matrix(N)}${arrow(5, '⏭')}${card('Mix columns', 'skipped', 'key', 3)}</div>` });
+          N = ark(N, o.K[2], '2', 'Round 2 (final round)');
+          S.push({ ph: 'Result', t: 'Ciphertext', c: 'key', say: `Ciphertext = <b>${C.match(/.{4}/g).join(' ')}</b>. Press <b>🔓 Decrypt</b> to get ${name} back.`, h: tiles(o.bits, { label: name, group: 4 }) + arrow(8, '🔒') + tiles(C, { label: 'ciphertext', group: 4, t: 'res', d0: 10 }) });
+        } else {
+          N = nib(C);
+          S.push({ ph: 'Decryption AES', t: 'Ciphertext in the matrix', c: 'undo', say: 'Decryption undoes every step <b>in reverse order</b>, starting with the last round key.', h: tiles(C, { label: 'ciphertext', group: 4 }) + `<div style="margin:10px 0 0 182px">${matrix(N, { d0: 18 })}</div>` });
+          N = ark(N, o.K[2], '2', 'Round 2 Decryption', true);
+          N = swapBottom(N, 'Round 2 Decryption', 'Undo swap bottom nibbles');
+          N = swapBits(N, 'Round 2 Decryption', 'Undo swap last 2 bits');
+          N = ark(N, o.K[1], '1', 'Round 1 Decryption', true);
+          N = mix(N, 'Round 1 Decryption', 'Mix XOR column', true);
+          N = swapBottom(N, 'Round 1 Decryption', 'Swap bottom nibbles');
+          N = swapBits(N, 'Round 1 Decryption', 'Swap last two bits');
+          N = ark(N, o.K[0], '0', 'Round 1 Decryption', 'last');   /* notes call this step "Add Round key 0" */
+          const P = flat(N), a = String.fromCharCode(parseInt(P.slice(0, 8), 2)), b = String.fromCharCode(parseInt(P.slice(8), 2));
+          S.push({ ph: 'Decryption AES', t: `${esc2(a + b)} Recovered`, c: 'place', say: `${sumOf(P.slice(0, 8))} = <b>${esc2(a)}</b>,  ${sumOf(P.slice(8))} = <b>${esc2(b)}</b>. <b>${esc2(a + b)}</b> recovered ✅`,
+            h: tiles(P, { label: 'plaintext bits', group: 8 }) + lines([`${P.slice(0, 8)} = ${sumOf(P.slice(0, 8))} = <span class="g">${esc2(a)}</span>`, `${P.slice(8)} = ${sumOf(P.slice(8))} = <span class="g">${esc2(b)}</span>`, `<span class="cx-box">${esc2(a + b)} Recovered</span>`], 4) });
+        }
+        return S;
       }
     },
-    cryptoMine('', t => {
-      const v = t.split(/[\s,;]+/).filter(Boolean).map(Number);
-      if (v.length !== 4 || v.some(x => !Number.isInteger(x) || x < 1)) return { error: 'Type four whole numbers: q, α, XA, XB  (e.g. 353, 3, 97, 233)' };
-      const [q, al, xa, xb] = v;
-      if (!isPrime(q) || q > 40000) return { error: 'q must be a prime number below 40 000.' };
-      if (al < 2 || al >= q) return { error: 'α must be between 2 and q − 1.' };
-      if (xa < 2 || xb < 2 || xa >= q - 1 || xb >= q - 1) return { error: 'XA and XB must be between 2 and q − 2.' };
-      return { q, a: al, xa, xb };
-    }),
-    { id: 'ex', label: '↺ Example', cls: 'misc', instant: true, run(m, a, emit) { Object.assign(m, S.dh.init()); emit('Textbook example: q = 353, α = 3, XA = 97, XB = 233 → K = 160.', {}, null); } }
-  ]
-});
+
+    rsa: {
+      name: 'RSA', icon: '🗝', tag: 'Asymmetric (public-key) cipher: encrypt with the PUBLIC key (e, n), decrypt with the PRIVATE key (d, n). Its safety comes from how hard it is to split n back into p × q.',
+      chips: ['prime', 'n', 'totient', 'gcd', 'dkey', 'keys', 'mod', 'rsaenc', 'rsadec'],
+      fields: [{ k: 'p', l: 'p (prime)', v: '3' }, { k: 'q', l: 'q (prime)', v: '11' }, { k: 'e', l: 'e', v: '3' }, { k: 'M', l: 'Plaintext M', v: '7' }],
+      ops: [['keys', '🔑 Steps #1–#6 (keys)', 'k'], ['enc', '🔒 Encryption', 'e'], ['dec', '🔓 Decryption', 'd'], ['all', '▶ All steps', 'a']],
+      parse(v) {
+        const [p, q2, e, M] = [v.p, v.q, v.e, v.M].map(x => +x);
+        if ([p, q2, e, M].some(x => !Number.isInteger(x) || x < 1)) return 'Use whole numbers.';
+        if (!isPrime(p) || !isPrime(q2) || p === q2) return 'p and q must be two different prime numbers.';
+        const n = p * q2, ph = (p - 1) * (q2 - 1);
+        if (n > 5000) return 'Keep p × q under 5000 so the working fits on screen.';
+        if (!(e > 1 && e < ph)) return `e must be between 1 and φ(n) = ${ph}.`;
+        const g = (a, b) => (b ? g(b, a % b) : a);
+        if (g(e, ph) !== 1) return `GCD(${e}, ${ph}) is not 1 — choose another e.`;
+        if (M >= n) return `M must be smaller than n = ${n}.`;
+        return { p, q: q2, e, M, n, ph };
+      },
+      build(o, op) {
+        const S = [];
+        let k = 0; while ((1 + k * o.ph) % o.e) k++;
+        const d = (1 + k * o.ph) / o.e;
+        const C = Number(BigInt(o.M) ** BigInt(o.e) % BigInt(o.n));
+        const keySteps = () => {
+          S.push({ ph: 'Key generation', t: 'Step #1: Choose two prime no.', c: 'prime', say: `p = <b>${o.p}</b> and q = <b>${o.q}</b>. Both are prime (only divisible by 1 and themselves).`,
+            h: `<div class="cx-flex">${card('p', o.p, 'key', 0)}${card('q', o.q, 'key', 1)}</div>` + lines([`${o.p} → divisible only by 1 and ${o.p} ✓`, `${o.q} → divisible only by 1 and ${o.q} ✓`], 2) });
+          S.push({ ph: 'Key generation', t: 'Step #2: Calculate n', c: 'n', say: `n = p × q = <b>${o.n}</b>.`, h: lines([{ t: 'n = p × q', c: 'big' }, `n = ${o.p} × ${o.q} = ${o.n}`, `<span class="cx-box">n = ${o.n}</span>`]) });
+          S.push({ ph: 'Key generation', t: 'Step #3: Calculate Euler Totient function', c: 'totient', say: `φ(n) = (p − 1)(q − 1) = <b>${o.ph}</b>.`,
+            h: lines([{ t: 'φ(n) = (p − 1)(q − 1)', c: 'big' }, `φ(n) = (${o.p} − 1)(${o.q} − 1)`, `φ(n) = (${o.p - 1})(${o.q - 1})`, `<span class="cx-box">φ(n) = ${o.ph}</span>`]) });
+          const fe = factorLadder(o.e), fp = factorLadder(o.ph);
+          S.push({ ph: 'Key generation', t: "Step #4: Choose value of 'e' such that 1 < e < φ(n)", c: 'gcd',
+            say: `Note: (i) 1 < e < φ(n) → 1 < ${o.e} < ${o.ph} ✓   (ii) GCD(e, φ(n)) = 1. There is <b>no common factor</b>, so <span class="g">e = ${o.e}</span>.`,
+            h: `<div class="cx-flex"><div>${lines([{ t: `e = ${o.e}`, c: 'cy' }])}${fe.html}</div><div>${lines([{ t: `φ(n) = ${o.ph}`, c: 'cy' }])}${fp.html}</div><div>` +
+              lines([`e = ${o.e} = ${fe.f.join(' × ') || o.e} × 1`, `φ(n) = ${o.ph} = ${fp.f.join(' × ')} × 1`, 'common factor: none', `GCD = 1 → <span class="cx-box">e = ${o.e}</span>`], 4) + '</div></div>' });
+          const rows = [], cls = [];
+          for (let i = 0; i <= k; i++) { const top = 1 + i * o.ph, ok = top % o.e === 0; rows.push([i, `1 + ${i}·${o.ph} = ${top}`, `${top} / ${o.e}`, ok ? `${top / o.e} ✓ whole number` : `${(top / o.e).toFixed(2)} ✗ decimal`]); cls.push(ok ? 'ok' : 'no'); }
+          S.push({ ph: 'Key generation', t: 'Step #5: Calculate private key (d)', c: 'dkey', say: `(e × d) mod φ(n) = 1. We make d = (1 + k·φ(n)) / e and try k = 0, 1, 2 … → <span class="g">d = ${d}</span>.`,
+            h: lines([{ t: '(e × d) mod φ(n) = 1', c: 'big' }, `(${o.e} × d) mod ${o.ph} = 1`, '<span class="m">we have to make  d = (1 + k·φ(n)) / e,  k = 0, 1, 2, …</span>']) + table(['k', '1 + k·φ(n)', '÷ e', 'd'], rows, { d0: 4, cls }) +
+              lines([`check: ${o.e} × ${d} mod ${o.ph} = ${o.e * d} mod ${o.ph} = 1 ✓`, `<span class="cx-box">d = ${d}</span>`], 5 + rows.length) });
+          S.push({ ph: 'Key generation', t: 'Step #6: Generate both keys', c: 'keys', say: `Public key = (e, n) = <span class="g">(${o.e}, ${o.n})</span>.  Private key = (d, n) = <span class="k">(${d}, ${o.n})</span>.`,
+            h: `<div class="cx-flex">${card('🔓 Public key = (e, n)', `(${o.e}, ${o.n})`, 'pub', 0)}${card('🔐 Private key = (d, n)', `(${d}, ${o.n})`, 'prv', 2)}</div>` + lines(['<span class="m">share the public key · keep the private key secret</span>'], 6) });
+        };
+        const power = (base, ex, name) => {
+          const big = BigInt(base) ** BigInt(ex), N = BigInt(o.n);
+          if (big.toString().length <= 22) {
+            const ld = longDiv(big, N);
+            return { h: lines([`${name} = (${base})<sup>${ex}</sup> mod (${o.n})`, `${name} = ${big} mod ${o.n}`]) + `<div style="margin:10px 0 0 40px">${ld.html}</div>`, v: Number(ld.r), note: `${big} mod ${o.n}` };
+          }
+          let x = 1; const rows = [];
+          for (let i = 1; i <= ex; i++) { const nx = (x * base) % o.n; rows.push([i, `${x} × ${base} = ${x * base}`, `mod ${o.n} = ${nx}`]); x = nx; }
+          const show = rows.length > 12 ? rows.slice(0, 5).concat([['…', '…', '…']], rows.slice(-5)) : rows;
+          return { h: lines([`${name} = (${base})<sup>${ex}</sup> mod (${o.n})`, '<span class="m">the power is too big to write, so multiply one step at a time and take mod each time</span>']) + table(['step', 'multiply', 'mod n'], show, { d0: 2 }), v: x, note: 'step by step' };
+        };
+        const encSteps = () => {
+          const pw = power(o.M, o.e, 'C');
+          S.push({ ph: 'Encryption', t: 'C = Mᵉ mod n', c: 'rsaenc', say: `C = cipher-text, e = public key, M = plaintext = <b>${o.M}</b>, n = <b>${o.n}</b>.`,
+            h: `<div class="cx-flex">${`<div class="cx-env" style="--d:0">✉ M = ${o.M}</div>`}${arrow(2, '+')}${card('🔓 public key', `(${o.e}, ${o.n})`, 'pub', 3)}</div>` + lines([{ t: 'C = M<sup>e</sup> mod n', c: 'big' }], 5) });
+          S.push({ ph: 'Encryption', t: `C = ${pw.note}`, c: 'mod', say: `Long division: the remainder is the cipher-text → <span class="g">C = ${pw.v}</span>.`, h: pw.h + lines([`<span class="cx-box">C = ${pw.v}</span>`], 6) });
+        };
+        const decSteps = () => {
+          const pw = power(C, d, 'M');
+          S.push({ ph: 'Decryption', t: 'M = Cᵈ mod n', c: 'rsadec', say: `Only the owner of the private key d = <span class="k">${d}</span> can do this.`,
+            h: `<div class="cx-flex"><div class="cx-env" style="--d:0">🔒 C = ${C}</div>${arrow(2, '+')}${card('🔐 private key', `(${d}, ${o.n})`, 'prv', 3)}</div>` + lines([{ t: 'M = C<sup>d</sup> mod n', c: 'big' }], 5) });
+          S.push({ ph: 'Decryption', t: `M = ${pw.note}`, c: 'mod', say: `<span class="g">M = ${pw.v}</span> recovered successfully ✅`, h: pw.h + lines([`<span class="cx-box">M = ${pw.v}</span>  recovered successfully`], 6) });
+        };
+        if (op === 'keys' || op === 'all') keySteps();
+        if (op === 'enc' || op === 'all') encSteps();
+        if (op === 'dec' || op === 'all') decSteps();
+        return S;
+      }
+    },
+
+    ecc: {
+      name: 'ECC (Elliptic Curve)', icon: '〰', tag: 'Asymmetric cipher built on the points of an elliptic curve y² = x³ + ax + b (mod p). Keys are made by adding a base point G to itself many times.',
+      chips: ['curve', 'nonsing', 'points', 'base', 'scalar', 'double', 'add', 'inverse', 'ecenc', 'ecdec'],
+      fields: [{ k: 'p', l: 'p (prime)', v: '11' }, { k: 'a', l: 'a', v: '1' }, { k: 'b', l: 'b', v: '6' }, { k: 'G', l: 'G (x,y)', v: '2,7' }, { k: 'nB', l: 'Private key nB', v: '7' }, { k: 'k', l: 'Random k', v: '3' }, { k: 'Pm', l: 'Message Pm (x,y)', v: '10,9' }],
+      ops: [['keys', '🔑 Key generation', 'k'], ['enc', '🔒 Encryption', 'e'], ['dec', '🔓 Decryption', 'd'], ['all', '▶ All steps', 'a']],
+      parse(v) {
+        const p = +v.p, a = +v.a, b = +v.b, nB = +v.nB, k = +v.k;
+        const pt = s => { const m = String(s).split(/[\s,()]+/).filter(Boolean).map(Number); return m.length === 2 && m.every(Number.isInteger) ? m : null; };
+        const G = pt(v.G), Pm = pt(v.Pm);
+        if (!isPrime(p) || p < 5 || p > 61) return 'p must be a prime between 5 and 61.';
+        if (![a, b].every(Number.isInteger)) return 'a and b must be whole numbers.';
+        if (md(4 * a ** 3 + 27 * b * b, p) === 0) return 'This curve is not valid (4a³ + 27b² mod p = 0).';
+        const on = P => P && P[0] >= 0 && P[1] >= 0 && P[0] < p && P[1] < p && md(P[1] * P[1], p) === md(P[0] ** 3 + a * P[0] + b, p);
+        if (!on(G)) return 'G is not a point on this curve.';
+        if (!on(Pm)) return 'Pm is not a point on this curve.';
+        if (!(nB >= 2 && nB <= 20 && k >= 2 && k <= 20)) return 'nB and k must be between 2 and 20.';
+        return { c: { p, a: md(a, p), b: md(b, p) }, G, Pm, nB, k };
+      },
+      build(o, op) {
+        const S = [], c = o.c, p = c.p;
+        const mulStep = (n, P, name, ph, title, cc, sayExtra) => {
+          const m = eMul(n, P, c), rows = m.rows.slice(1).map(r => [`${r[0]}${name}`, r[2].kind === 'double' ? `${name} + ${name}` : `${r[0] - 1}${name} + ${name}`, r[2].lam != null ? `λ = ${r[2].lam}` : (r[2].kind === 'inf' ? 'vertical → O' : '—'), ps(r[1])]);
+          const path = m.rows.map(r => r[1]);
+          S.push({ ph, t: title, c: cc, say: `${n}${name} = ${name} added ${n} times → <span class="g">${ps(m.R)}</span>. ${sayExtra || ''}`,
+            h: `<div class="cx-flex"><div>${table(['point', 'how', 'slope', 'result'], rows.length > 9 ? rows.slice(0, 4).concat([['…', '…', '…', '…']], rows.slice(-4)) : rows, { d0: 1, cls: rows.map((_, i) => i === rows.length - 1 ? 'ok' : '') })}</div>` +
+              graph(c, [{ P, col: '#22d3ee', lab: name, d: 1 }, { P: m.R, col: '#34d399', lab: `${n}${name}`, d: rows.length + 2 }], path) + '</div>' });
+          return m;
+        };
+        const curveSteps = () => {
+          const disc = 4 * c.a ** 3 + 27 * c.b * c.b;
+          S.push({ ph: 'Setup', t: 'Choose the elliptic curve', c: 'curve', say: `y² = x³ + ${c.a}x + ${c.b} (mod ${p}). Check: 4a³ + 27b² mod p = <b>${md(disc, p)}</b> ≠ 0, so the curve is valid.`,
+            h: `<div class="cx-flex"><div>${lines([{ t: 'y² = x³ + ax + b  (mod p)', c: 'big' }, `y² = x³ + ${c.a}x + ${c.b}  (mod ${p})`, '<span class="m">valid only if 4a³ + 27b² mod p ≠ 0</span>', `4·${c.a}³ + 27·${c.b}² = ${disc}`, `${disc} mod ${p} = ${md(disc, p)} ≠ 0 ✓`])}</div>${graph(c, [])}</div>` });
+          const pts = curvePts(c), rows = [];
+          for (let x = 0; x < p; x++) { const r = md(x ** 3 + c.a * x + c.b, p), ys = pts.filter(P => P[0] === x).map(P => P[1]); rows.push([x, `${x}³ + ${c.a}·${x} + ${c.b} mod ${p} = ${r}`, ys.length ? 'yes' : 'no', ys.length ? ys.map(y => `(${x},${y})`).join(' ') : '—']); }
+          S.push({ ph: 'Setup', t: `Find all points on the curve (${pts.length} + O)`, c: 'points', say: `For each x, if x³ + ax + b mod p is a square, we get two points (x, y) and (x, p − y). There are <b>${pts.length}</b> points plus the point at infinity O.`,
+            h: `<div class="cx-flex"><div>${table(['x', 'x³ + ax + b mod p', 'square?', 'points'], rows.length > 13 ? rows.filter(r => r[2] === 'yes').slice(0, 12) : rows, { d0: 0, cls: rows.map(r => r[2] === 'yes' ? 'ok' : 'no') })}</div>${graph(c, pts.map((P, i) => ({ P, col: '#22d3ee', lab: '', d: 2 + i * .4 })))}</div>` });
+          S.push({ ph: 'Setup', t: `Choose the base point G = ${ps(o.G)}`, c: 'base', say: `Everyone agrees on the public point <b>G = ${ps(o.G)}</b>.`, h: `<div class="cx-flex"><div>${lines([`G = ${ps(o.G)}`, `check: ${o.G[1]}² mod ${p} = ${md(o.G[1] ** 2, p)}`, `${o.G[0]}³ + ${c.a}·${o.G[0]} + ${c.b} mod ${p} = ${md(o.G[0] ** 3 + c.a * o.G[0] + c.b, p)} ✓ on the curve`])}</div>${graph(c, [{ P: o.G, col: '#fbbf24', lab: 'G' }])}</div>` });
+        };
+        const keySteps = () => {
+          S.push({ ph: 'Key generation', t: `Choose private key nB = ${o.nB}`, c: 'scalar', say: `The receiver keeps <span class="k">nB = ${o.nB}</span> secret. The public key will be PB = nB × G.`, h: `<div class="cx-flex">${card('🔐 private key nB', o.nB, 'prv', 0)}${arrow(2)}${lines([{ t: 'PB = nB × G = G + G + … + G', c: 'big' }], 3)}</div>` });
+          const d2 = eAdd(o.G, o.G, c);
+          S.push({ ph: 'Key generation', t: `2G = G + G (point doubling)`, c: 'double', say: `Doubling uses the tangent slope λ = (3x₁² + a)/(2y₁). Result <span class="g">2G = ${ps(d2.R)}</span>.`,
+            h: `<div class="cx-flex"><div>${addLines(d2, c, 'G', 'G')}</div>${graph(c, [{ P: o.G, col: '#fbbf24', lab: 'G', d: 1 }, { P: d2.R, col: '#34d399', lab: '2G', d: 7 }], [o.G, d2.R])}</div>` });
+          if (o.nB >= 3 && d2.R) {
+            const a3 = eAdd(d2.R, o.G, c);
+            if (a3.kind === 'add') S.push({ ph: 'Key generation', t: '3G = 2G + G (point addition)', c: 'add', say: `Two different points: λ = (y₂ − y₁)/(x₂ − x₁). Result <span class="g">3G = ${ps(a3.R)}</span>.`,
+              h: `<div class="cx-flex"><div>${addLines(a3, c, '2G', 'G')}</div>${graph(c, [{ P: d2.R, col: '#22d3ee', lab: '2G', d: 1 }, { P: o.G, col: '#fbbf24', lab: 'G', d: 1 }, { P: a3.R, col: '#34d399', lab: '3G', d: 7 }], [d2.R, o.G, a3.R])}</div>` });
+          }
+          const m = mulStep(o.nB, o.G, 'G', 'Key generation', `Public key PB = ${o.nB} × G`, 'scalar', 'The same formulas, repeated.');
+          S.push({ ph: 'Key generation', t: 'Generate both keys', c: 'scalar', say: `Public key <span class="g">PB = ${ps(m.R)}</span> (share it).  Private key <span class="k">nB = ${o.nB}</span> (keep it secret).`,
+            h: `<div class="cx-flex">${card('🔓 Public key PB', ps(m.R), 'pub', 0)}${card('🔐 Private key nB', o.nB, 'prv', 2)}${graph(c, [{ P: o.G, col: '#fbbf24', lab: 'G' }, { P: m.R, col: '#34d399', lab: 'PB' }])}</div>` });
+          return m.R;
+        };
+        const PB = eMul(o.nB, o.G, c).R;
+        const C1 = eMul(o.k, o.G, c).R, kPB = eMul(o.k, PB, c).R;
+        const C2s = eAdd(o.Pm, kPB, c);
+        const encSteps = () => {
+          S.push({ ph: 'Encryption', t: 'Message point and random k', c: 'ecenc', say: `The message is the point <b>Pm = ${ps(o.Pm)}</b>. The sender picks a random <span class="k">k = ${o.k}</span> and uses the receiver’s public key PB = ${ps(PB)}.`,
+            h: `<div class="cx-flex"><div>${card('✉ message Pm', ps(o.Pm), 'key', 0)}<br>${card('random k', o.k, '', 1)}<br>${card('🔓 PB', ps(PB), 'pub', 2)}</div>${lines([{ t: 'Cm = { C1, C2 }', c: 'big' }, 'C1 = k × G', 'C2 = Pm + k × PB'], 3)}</div>` });
+          mulStep(o.k, o.G, 'G', 'Encryption', `C1 = k × G = ${o.k}G`, 'scalar');
+          mulStep(o.k, PB, 'PB', 'Encryption', `k × PB = ${o.k}PB`, 'scalar');
+          if (C2s.kind === 'add' || C2s.kind === 'double') S.push({ ph: 'Encryption', t: 'C2 = Pm + k × PB', c: 'add', say: `Add the message point and kPB → <span class="g">C2 = ${ps(C2s.R)}</span>.`,
+            h: `<div class="cx-flex"><div>${addLines(C2s, c, 'Pm', 'kPB')}</div>${graph(c, [{ P: o.Pm, col: '#fbbf24', lab: 'Pm', d: 1 }, { P: kPB, col: '#22d3ee', lab: 'kPB', d: 1 }, { P: C2s.R, col: '#34d399', lab: 'C2', d: 7 }], [o.Pm, kPB, C2s.R])}</div>` });
+          S.push({ ph: 'Encryption', t: 'Ciphertext Cm = { C1, C2 }', c: 'ecenc', say: `Send <b>Cm = { ${ps(C1)}, ${ps(C2s.R)} }</b>.`, h: `<div class="cx-flex">${card('C1', ps(C1), 'pub', 0)}${card('C2', ps(C2s.R), 'pub', 1)}${graph(c, [{ P: C1, col: '#34d399', lab: 'C1' }, { P: C2s.R, col: '#34d399', lab: 'C2' }])}</div>` });
+        };
+        const decSteps = () => {
+          const m = eMul(o.nB, C1, c).R;
+          mulStep(o.nB, C1, 'C1', 'Decryption', `nB × C1 = ${o.nB} × C1`, 'ecdec', `It equals k × PB = ${ps(kPB)} ✓`);
+          if (!m) { S.push({ ph: 'Decryption', t: 'nB × C1 = O', c: 'ecdec', say: 'nB × C1 is the point at infinity, so Pm = C2.', h: lines([`Pm = C2 = ${ps(C2s.R)}`]) }); return; }
+          const neg = [m[0], md(-m[1], p)];
+          S.push({ ph: 'Decryption', t: 'Negative point −(nB × C1)', c: 'ecdec', say: `To subtract, add the negative point: −(x, y) = (x, −y mod p) = <span class="k">${ps(neg)}</span>.`,
+            h: lines([{ t: 'Pm = C2 − nB × C1', c: 'big' }, `−${ps(m)} = (${m[0]}, −${m[1]} mod ${p}) = ${ps(neg)}`]) });
+          const r = eAdd(C2s.R, neg, c);
+          if (r.kind === 'add' || r.kind === 'double') S.push({ ph: 'Decryption', t: 'Pm = C2 + (−nB × C1)', c: 'add', say: `<span class="g">Pm = ${ps(r.R)}</span> recovered successfully ✅`,
+            h: `<div class="cx-flex"><div>${addLines(r, c, 'C2', '−nB·C1')}</div>${graph(c, [{ P: C2s.R, col: '#22d3ee', lab: 'C2', d: 1 }, { P: neg, col: '#f472b6', lab: '−nB·C1', d: 1 }, { P: r.R, col: '#34d399', lab: 'Pm', d: 7 }], [C2s.R, neg, r.R])}</div>` });
+        };
+        if (op === 'keys' || op === 'all') { curveSteps(); keySteps(); }
+        if (op === 'enc' || op === 'all') encSteps();
+        if (op === 'dec' || op === 'all') decSteps();
+        return S;
+      }
+    }
+  };
+
+  /* ---------------- UI ---------------- */
+  function concept(key) {
+    const c = CONCEPT[key]; if (!c) return;
+    const box = q('#cxConcept');
+    box.innerHTML = `<h4><span>📖 ${c[0]}</span><button title="Close">✕</button></h4>${c[1]}${c[2] ? `<div class="ex">${esc2(c[2])}</div>` : ''}`;
+    box.querySelector('button').onclick = () => { box.classList.remove('open'); document.querySelectorAll('.cx-chip').forEach(x => x.classList.remove('on')); setTimeout(autosize, 60); };
+    box.classList.remove('open'); void box.offsetWidth; box.classList.add('open');
+    document.querySelectorAll('.cx-chip').forEach(x => x.classList.toggle('on', x.dataset.c === key));
+    setTimeout(autosize, 60);
+  }
+  function show(i) {
+    if (!steps.length) return;
+    si = Math.max(0, Math.min(i, steps.length - 1));
+    const s = steps[si], sc = q('#cxScene');
+    q('#cxTag').textContent = s.ph;
+    q('#cxStepTitle').innerHTML = s.t;
+    q('#cxWhy').style.display = s.c ? '' : 'none';
+    q('#cxWhy').textContent = s.c ? `ℹ What is “${CONCEPT[s.c][0]}”?` : '';
+    q('#cxWhy').onclick = () => concept(s.c);
+    sc.style.setProperty('--k', (1 / parseFloat(q('#cxSpd').value)).toFixed(3));
+    sc.innerHTML = s.h;
+    q('#cxSay').innerHTML = s.say;
+    q('#cxProg').style.width = (steps.length > 1 ? si / (steps.length - 1) * 100 : 100) + '%';
+    q('#cxCnt').textContent = `${si + 1} / ${steps.length}`;
+    document.querySelectorAll('.cx-st').forEach((b, j) => { b.classList.toggle('on', j === si); b.classList.toggle('done', j < si); });
+    const on = document.querySelector('.cx-st.on'); if (on) on.scrollIntoView({ block: 'nearest' });
+    setTimeout(autosize, 80); setTimeout(autosize, 1800);
+  }
+  function stopP() { clearInterval(timer); timer = null; q('#cxPlay').textContent = '▶'; }
+  function playP() {
+    stopP(); if (si >= steps.length - 1) return;
+    q('#cxPlay').textContent = '⏸';
+    timer = setInterval(() => { if (si >= steps.length - 1) return stopP(); show(si + 1); }, 4200 / parseFloat(q('#cxSpd').value));
+  }
+  function run(op) {
+    const L = LIB[id], vals = {};
+    L.fields.forEach(f => { vals[f.k] = q('#cxf_' + f.k).value; });
+    const o = L.parse(vals);
+    q('#cxErr').textContent = typeof o === 'string' ? o : '';
+    if (typeof o === 'string') return;
+    steps = L.build(o, op);
+    let last = '', h = '';
+    steps.forEach((s, j) => { if (s.ph !== last) { h += `<div class="cx-ph">${s.ph}</div>`; last = s.ph; } h += `<button class="cx-st" data-i="${j}"><i>${j + 1}</i><span>${s.t}</span></button>`; });
+    q('#cxSteps').innerHTML = h;
+    document.querySelectorAll('.cx-st').forEach(b => b.onclick = () => { stopP(); show(+b.dataset.i); });
+    show(0); playP();
+  }
+  function open(key) {
+    stopP(); id = key; steps = []; const L = LIB[key];
+    q('#cxIc').textContent = L.icon; q('#cxName').textContent = L.name; q('#cxDesc').textContent = L.tag;
+    q('#cxChips').innerHTML = '<span style="font:800 11px Plus Jakarta Sans,sans-serif;color:#64748b;align-self:center">CONCEPTS:</span>' + L.chips.map(c => `<button class="cx-chip" data-c="${c}">${CONCEPT[c][0]}</button>`).join('');
+    document.querySelectorAll('.cx-chip').forEach(b => b.onclick = () => concept(b.dataset.c));
+    q('#cxFields').innerHTML = L.fields.map(f => `<div class="f ${f.w ? 'w' : ''}"><label>${f.l}</label><input id="cxf_${f.k}" value="${esc2(f.v)}"></div>`).join('');
+    q('#cxOps').innerHTML = L.ops.map(o => `<button class="cx-b ${o[2]}" data-op="${o[0]}">${o[1]}</button>`).join('') + '<button class="cx-b m" data-op="ex">↺ Example</button>';
+    document.querySelectorAll('#cxOps .cx-b').forEach(b => b.onclick = () => {
+      if (b.dataset.op === 'ex') { L.fields.forEach(f => { q('#cxf_' + f.k).value = f.v; }); q('#cxErr').textContent = ''; return; }
+      run(b.dataset.op);
+    });
+    q('#cxConcept').classList.remove('open');
+    run(L.ops[0][0]);
+  }
+  function init() {
+    q('#cxPlay').onclick = () => { if (timer) stopP(); else { if (si >= steps.length - 1) show(0); playP(); } };
+    q('#cxNext').onclick = () => { stopP(); show(si + 1); };
+    q('#cxPrev').onclick = () => { stopP(); show(si - 1); };
+    q('#cxRe').onclick = () => show(si);
+    q('#cxSpd').oninput = () => { if (timer) playP(); };
+  }
+  return { open, init, stop: stopP, LIB, CONCEPT, _steps: () => steps, show };
+})();
+
+/* crypto items open the separate CX engine (see select()) */
+[['des', 'DES', '🔒'], ['aes', 'AES', '🧱'], ['rsa', 'RSA', '🗝'], ['ecc', 'ECC', '〰']].forEach(([k, n, ic]) => { S[k] = { name: n, icon: ic, crypto: true }; });
+CX.init();
 
 select('array');
 
