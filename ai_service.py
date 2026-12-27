@@ -129,6 +129,8 @@ GENERAL RULES:
 - Do not invent university policies or official information.
 - Clearly mention when information is uncertain.
 - Be polite and professional.
+- Reply in the same language and script as the student's question: Roman Urdu
+  question -> Roman Urdu answer, Urdu script -> Urdu, English -> English.
 """
 
 
@@ -357,12 +359,20 @@ def transcribe_audio(audio_bytes, filename="voice.wav"):
 
     if groq_client is not None:
         try:
-            result = groq_client.audio.transcriptions.create(
-                file=(filename, audio_bytes),
-                model=GROQ_WHISPER_MODEL,
-                temperature=0.0
-            )
+            options = {
+                "file": (filename, audio_bytes),
+                "model": GROQ_WHISPER_MODEL,
+                "temperature": 0.0,
+                # university ke alfaaz pehchanne mein madad
+                "prompt": "University of Rasul helpdesk: admission, fee challan, "
+                          "exam, semester, GPA, CGPA, CMS, scholarship.",
+            }
+            result = groq_client.audio.transcriptions.create(**options)
             text = (getattr(result, "text", "") or "").strip()
+            # Urdu bolne par Hindi likhai aa jaye to Urdu mein dobara likhwayein
+            if any("\u0900" <= ch <= "\u097f" for ch in text):
+                result = groq_client.audio.transcriptions.create(language="ur", **options)
+                text = (getattr(result, "text", "") or "").strip()
             if text:
                 return text
         except Exception as e:
@@ -378,7 +388,7 @@ def transcribe_audio(audio_bytes, filename="voice.wav"):
                 contents=[
                     types.Part.from_bytes(data=audio_bytes, mime_type="audio/wav"),
                     "Transcribe this speech exactly as spoken, in the language that was "
-                    "spoken (Urdu in Urdu script, Hindi in Devanagari, English in English). "
+                    "spoken (Urdu or Hindi speech in Urdu script, English in English). "
                     "Output only the transcript, nothing else."
                 ],
                 config=types.GenerateContentConfig(
