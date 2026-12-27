@@ -1976,6 +1976,10 @@ Rules:
 - Add a one-sentence explanation.
 - Use only the supplied material where material is provided.
 - Do not invent facts outside the topic.
+- Language: if the subject is Urdu (Urdu language, grammar, literature, poetry,
+  or the study material is an Urdu lesson), write the whole quiz in Urdu script.
+  For every other subject, write the whole quiz in English, even if the topic
+  is typed in Roman Urdu.
 """
                 with st.spinner("Preparing your quiz..."):
                     st.session_state.quiz_result = ask_ai(prompt)
